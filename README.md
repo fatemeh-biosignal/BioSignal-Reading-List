@@ -171,7 +171,8 @@ Here is a categorized guide to what you can find in this repository:
 - 📑 **[Full Manuscript](full_paper_manuscript.md)** — Master template linking all paper sections.
 - 🎬 **[Demo Script](demo_script.md)** — 2-minute video presentation script.
 - 🛡️ **[Reviewer Rebuttal Plan](reviewer_rebuttal_plan.md)** — Preparation for ICEE peer-review questions.
-
+- 📊 **[Pitch Deck](khwarizmi_pitch_deck.md)** — Slide-by-slide structure for the Khwarizmi defense.
+  
 ### 🌍 Community & Standards
 - 🤝 **[Contributing](CONTRIBUTING.md)** — Guidelines for open-source contributions.
 - 🤝 **[Contributors Guide](CONTRIBUTORS.md)** — Coding standards and Git workflow.
