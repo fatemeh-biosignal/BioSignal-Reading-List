@@ -122,6 +122,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🩸 **[Metabolic Integration](metabolic_wearables_integration.md)** — Future roadmap for glucose and lactate monitoring.
 - ⚕️ **[Screening vs. Diagnosis](screening_vs_diagnosis.md)** — Clarifying BioSignal's role as a screening tool.
 - 🎯 **[Clinical Validation Gap](clinical_validation_gap.md)** — Avoiding the mistakes of commercial wearables.
+- 🧬 **[Chemo-Physical Platform](chemo_physical_platform.md)** — Fusing ECG with sweat biosensors for BioSignal 3.0.
   
 ### 📊 Business & Commercialization
 - 💼 **[Business Model](business_model.md)** — Value proposition and revenue streams.
