@@ -95,6 +95,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🛡️ **[Threat Model](cybersecurity_threat_model.md)** — STRIDE analysis and cybersecurity mitigations.
 - 📐 **[Mechanical Design](mechanical_design.md)** — Enclosure materials and ergonomics.
 - 🧬 **[Multi-Modal Sensing](multimodal_sensing_strategy.md)** — Future strategy for combining ECG, PPG, and ACC data.
+- 🚨 **[Incident Response Plan](cybersecurity_incident_response.md)** — Protocol for handling data breaches.
 
 ### 🩺  Medical & Clinical
 - 🩺 **[Clinical Roadmap](clinical_roadmap.md)** — Steps for clinical validation.
