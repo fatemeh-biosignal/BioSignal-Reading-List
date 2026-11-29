@@ -119,6 +119,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🧪 **[Biocompatibility Testing](biocompatibility/biocompatibility_testing_plan.md)** — ISO 10993 plan for safe skin contact.
 - 🤖 **[Future MedTech Trends](future_medtech_trends.md)** — Integration of robotics and targeted drug delivery.
 - 🩸 **[Metabolic Integration](metabolic_wearables_integration.md)** — Future roadmap for glucose and lactate monitoring.
+- ⚕️ **[Screening vs. Diagnosis](screening_vs_diagnosis.md)** — Clarifying BioSignal's role as a screening tool.
   
 ### 📊 Business & Commercialization
 - 💼 **[Business Model](business_model.md)** — Value proposition and revenue streams.
