@@ -120,6 +120,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🤖 **[Future MedTech Trends](future_medtech_trends.md)** — Integration of robotics and targeted drug delivery.
 - 🩸 **[Metabolic Integration](metabolic_wearables_integration.md)** — Future roadmap for glucose and lactate monitoring.
 - ⚕️ **[Screening vs. Diagnosis](screening_vs_diagnosis.md)** — Clarifying BioSignal's role as a screening tool.
+- 🎯 **[Clinical Validation Gap](clinical_validation_gap.md)** — Avoiding the mistakes of commercial wearables.
   
 ### 📊 Business & Commercialization
 - 💼 **[Business Model](business_model.md)** — Value proposition and revenue streams.
