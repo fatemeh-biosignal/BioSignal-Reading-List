@@ -125,7 +125,8 @@ Here is a categorized guide to what you can find in this repository:
 - 🎯 **[Clinical Validation Gap](clinical_validation_gap.md)** — Avoiding the mistakes of commercial wearables.
 - 🧬 **[Chemo-Physical Platform](chemo_physical_platform.md)** — Fusing ECG with sweat biosensors for BioSignal 3.0.
 - 📱 **[Remote Monitoring & EMA](remote_monitoring_ema.md)** — Combining passive ECG with active patient feedback.
-  
+- 👴 **[Healthy Ageing](healthy_ageing_prevention.md)** — Preventive healthcare strategy for the elderly.
+
 ### 📊 Business & Commercialization
 - 💼 **[Business Model](business_model.md)** — Value proposition and revenue streams.
 - 📈 **[Business Model Canvas](business_model_canvas.md)** — Visual summary of the model.
