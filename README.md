@@ -40,6 +40,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🌱 **[Environmental Impact](environmental_impact_plan.md)** — Sustainability and e-waste management.
 - 🔬 **[Advanced Diagnostics](advanced_diagnostics_roadmap.md)** — Future roadmap for AI-assisted medical imaging.
 - 🎯 **[Project KPIs](project_kpis.md)** — Measurable metrics for technical and clinical success.
+- 🏆 **[Khwarizmi Project Summary](khwarizmi_project_summary.md)** — Official one-page summary for the award.
 
 ### 💻 Software & Algorithms
 - 🚀 **[Main Pipeline](main.py)** — The main script to run the entire project.
