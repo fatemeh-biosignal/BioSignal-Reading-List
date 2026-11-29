@@ -258,3 +258,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `chemo_physical_platform.md` to outline the future fusion of ECG and sweat biosensors.
 - Created `khwarizmi_project_summary.md` to align the project with the Khwarizmi Award criteria.
 - Created `khwarizmi_pitch_deck.md` to outline the final presentation slides.
+- Created `remote_monitoring_ema.md` to integrate patient-reported outcomes with passive sensing.
