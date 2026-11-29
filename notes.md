@@ -259,3 +259,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `khwarizmi_project_summary.md` to align the project with the Khwarizmi Award criteria.
 - Created `khwarizmi_pitch_deck.md` to outline the final presentation slides.
 - Created `remote_monitoring_ema.md` to integrate patient-reported outcomes with passive sensing.
+- Created `startup_conference_strategy.md` to plan for future investor networking and global exposure.
