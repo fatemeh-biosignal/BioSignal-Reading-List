@@ -253,3 +253,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `mlops_monitoring_plan.md` to address model drift and continuous learning for SaMD.
 ### November 29, 2026
 - Created `screening_vs_diagnosis.md` to align the project with industry standards for wearable screening.
+- Created `clinical_validation_gap.md` to ensure BioSignal validates its AI on real pathological data.
