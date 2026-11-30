@@ -74,6 +74,7 @@ Here is a categorized guide to what you can find in this repository:
 - ⚙️ **[TinyML Optimization](tinyml_optimization.md)** — Techniques for running AI on microcontrollers.
 - 📡 **[MLOps & Monitoring](mlops_monitoring_plan.md)** — Model drift detection and continuous learning.
 - 🏷️ **[Data Annotation Strategy](data_annotation_strategy.md)** — AAMI standards for labeling ECG data.
+- 🧠 **[Self-Supervised Learning](self_supervised_waveform_analysis.md)** — Future roadmap for advanced waveform analysis.
 
 ### 🔌 Hardware & Embedded Systems
 - 💻 **[Embedded C Code](embedded_c_code.c)** — C implementation for microcontrollers.
