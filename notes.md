@@ -263,3 +263,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `healthy_ageing_prevention.md` to outline preventive care for the elderly.
 ### November 30, 2026
 - Created `data_privacy_impact_assessment.md` to ensure compliance with GDPR and data protection laws.
+- Created `bioelectronic_therapeutics.md` to explore closed-loop drug delivery inspired by transdermal bioelectronics.
