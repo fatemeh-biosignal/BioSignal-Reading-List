@@ -41,6 +41,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🔬 **[Advanced Diagnostics](advanced_diagnostics_roadmap.md)** — Future roadmap for AI-assisted medical imaging.
 - 🎯 **[Project KPIs](project_kpis.md)** — Measurable metrics for technical and clinical success.
 - 🏆 **[Khwarizmi Project Summary](khwarizmi_project_summary.md)** — Official one-page summary for the award.
+- 🎯 **[Project Milestones](project_milestones.md)** — Timeline of tangible deliverables.
 
 ### 💻 Software & Algorithms
 - 🚀 **[Main Pipeline](main.py)** — The main script to run the entire project.
