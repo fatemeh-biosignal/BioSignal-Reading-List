@@ -268,3 +268,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `data_annotation_strategy.md` to ensure high-quality ground truth for training the AI.
 - Created `self_supervised_waveform_analysis.md` to explore advanced AI techniques beyond supervised learning.
 - Created `protein_biomarker_monitoring.md` to explore continuous heart attack detection via cTnI.
+- Created `wearable_ultrasound_integration.md` to explore the ultimate BioSignal 4.0 patch with MEMS ultrasound.
