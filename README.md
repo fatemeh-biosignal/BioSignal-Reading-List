@@ -131,6 +131,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🛡️ **[Data Privacy Assessment](data_privacy_impact_assessment.md)** — DPIA and GDPR compliance for patient data.
 - 💊 **[Bioelectronic Therapeutics](bioelectronic_therapeutics.md)** — Roadmap for closed-loop drug delivery.
 - 🩸 **[Protein Biomarker Monitoring](protein_biomarker_monitoring.md)** — Future integration of cTnI (Troponin) sensors.
+- 🩻 **[Wearable Ultrasound](wearable_ultrasound_integration.md)** — Future roadmap for continuous hemodynamic imaging.
 
 ### 📊 Business & Commercialization
 - 💼 **[Business Model](business_model.md)** — Value proposition and revenue streams.
