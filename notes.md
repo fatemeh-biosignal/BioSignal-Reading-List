@@ -267,3 +267,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `research_data_ecosystem.md` to outline how BioSignal integrates with other wearables for multimodal research.
 - Created `data_annotation_strategy.md` to ensure high-quality ground truth for training the AI.
 - Created `self_supervised_waveform_analysis.md` to explore advanced AI techniques beyond supervised learning.
+- Created `protein_biomarker_monitoring.md` to explore continuous heart attack detection via cTnI.
