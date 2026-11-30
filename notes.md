@@ -264,3 +264,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 ### November 30, 2026
 - Created `data_privacy_impact_assessment.md` to ensure compliance with GDPR and data protection laws.
 - Created `bioelectronic_therapeutics.md` to explore closed-loop drug delivery inspired by transdermal bioelectronics.
+- Created `research_data_ecosystem.md` to outline how BioSignal integrates with other wearables for multimodal research.
