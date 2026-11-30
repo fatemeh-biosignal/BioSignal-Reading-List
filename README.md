@@ -126,6 +126,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🧬 **[Chemo-Physical Platform](chemo_physical_platform.md)** — Fusing ECG with sweat biosensors for BioSignal 3.0.
 - 📱 **[Remote Monitoring & EMA](remote_monitoring_ema.md)** — Combining passive ECG with active patient feedback.
 - 👴 **[Healthy Ageing](healthy_ageing_prevention.md)** — Preventive healthcare strategy for the elderly.
+- 🛡️ **[Data Privacy Assessment](data_privacy_impact_assessment.md)** — DPIA and GDPR compliance for patient data.
 
 ### 📊 Business & Commercialization
 - 💼 **[Business Model](business_model.md)** — Value proposition and revenue streams.
