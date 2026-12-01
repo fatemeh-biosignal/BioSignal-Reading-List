@@ -277,3 +277,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `adaptive_signal_correction.md` to solve the misplacement issue via smart electrode arrays and AI inversion.
 - Created `female_health_monitoring_strategy.md` to address the impact of hormonal cycles on ECG baselines.
 - Created `local_llm_health_reports.md` to explore on-device LLMs for personalized patient reports.
+- Created `inclusive_data_strategy.md` to address AI bias and real-world validation challenges.
