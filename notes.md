@@ -279,3 +279,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `local_llm_health_reports.md` to explore on-device LLMs for personalized patient reports.
 - Created `inclusive_data_strategy.md` to address AI bias and real-world validation challenges.
 - Created `spatial_signal_modeling.md` to explore mathematical modeling of cardiac signals for wearable patches.
+- Created `defense_prep_qa.md` to prepare for tough questions during the Khwarizmi defense.
