@@ -190,6 +190,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🎬 **[Demo Script](demo_script.md)** — 2-minute video presentation script.
 - 🛡️ **[Reviewer Rebuttal Plan](reviewer_rebuttal_plan.md)** — Preparation for ICEE peer-review questions.
 - 📊 **[Pitch Deck](khwarizmi_pitch_deck.md)** — Slide-by-slide structure for the Khwarizmi defense.
+- 🛡️ **[Defense Prep Q&A](defense_prep_qa.md)** — Anticipated judge questions and answers.
   
 ### 🌍 Community & Standards
 - 🤝 **[Contributing](CONTRIBUTING.md)** — Guidelines for open-source contributions.
