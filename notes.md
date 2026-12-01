@@ -273,3 +273,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 ### December 1, 2026
 - Created `grants_and_awards_tracker.md` to filter relevant funding opportunities.
 - Created `acoustic_sensing_integration.md` to explore sonar-based movement tracking (inspired by Cornell's EchoMotion).
+- Created `electrode_placement_guide.md` to address the clinical challenge of ECG lead misplacement.
