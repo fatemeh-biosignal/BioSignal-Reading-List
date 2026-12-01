@@ -270,3 +270,5 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `protein_biomarker_monitoring.md` to explore continuous heart attack detection via cTnI.
 - Created `wearable_ultrasound_integration.md` to explore the ultimate BioSignal 4.0 patch with MEMS ultrasound.
 - Created `project_milestones.md` to define the step-by-step deliverables from software to commercialization.
+### December 1, 2026
+- Created `grants_and_awards_tracker.md` to filter relevant funding opportunities.
