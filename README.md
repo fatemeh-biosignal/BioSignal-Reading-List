@@ -100,6 +100,7 @@ Here is a categorized guide to what you can find in this repository:
 - 📐 **[Mechanical Design](mechanical_design.md)** — Enclosure materials and ergonomics.
 - 🧬 **[Multi-Modal Sensing](multimodal_sensing_strategy.md)** — Future strategy for combining ECG, PPG, and ACC data.
 - 🚨 **[Incident Response Plan](cybersecurity_incident_response.md)** — Protocol for handling data breaches.
+- 🔊 **[Acoustic Sensing](acoustic_sensing_integration.md)** — Sonar-based body tracking for cardiac rehab.
 
 ### 🩺  Medical & Clinical
 - 🩺 **[Clinical Roadmap](clinical_roadmap.md)** — Steps for clinical validation.
