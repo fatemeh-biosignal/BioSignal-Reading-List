@@ -272,3 +272,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `project_milestones.md` to define the step-by-step deliverables from software to commercialization.
 ### December 1, 2026
 - Created `grants_and_awards_tracker.md` to filter relevant funding opportunities.
+- Created `acoustic_sensing_integration.md` to explore sonar-based movement tracking (inspired by Cornell's EchoMotion).
