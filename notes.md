@@ -276,3 +276,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `electrode_placement_guide.md` to address the clinical challenge of ECG lead misplacement.
 - Created `adaptive_signal_correction.md` to solve the misplacement issue via smart electrode arrays and AI inversion.
 - Created `female_health_monitoring_strategy.md` to address the impact of hormonal cycles on ECG baselines.
+- Created `local_llm_health_reports.md` to explore on-device LLMs for personalized patient reports.
