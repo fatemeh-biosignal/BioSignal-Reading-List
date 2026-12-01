@@ -77,6 +77,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🏷️ **[Data Annotation Strategy](data_annotation_strategy.md)** — AAMI standards for labeling ECG data.
 - 🧠 **[Self-Supervised Learning](self_supervised_waveform_analysis.md)** — Future roadmap for advanced waveform analysis.
 - 🧠 **[Local LLM Health Reports](local_llm_health_reports.md)** — Privacy-preserving AI interpretation for patients.
+- 🌍 **[Inclusive Data Strategy](inclusive_data_strategy.md)** — Ensuring AI works for diverse body types and real-world conditions.
 
 ### 🔌 Hardware & Embedded Systems
 - 💻 **[Embedded C Code](embedded_c_code.c)** — C implementation for microcontrollers.
