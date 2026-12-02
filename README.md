@@ -43,6 +43,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🏆 **[Khwarizmi Project Summary](khwarizmi_project_summary.md)** — Official one-page summary for the award.
 - 🎯 **[Project Milestones](project_milestones.md)** — Timeline of tangible deliverables.
 
+
 ### 💻 Software & Algorithms
 - 🚀 **[Main Pipeline](main.py)** — The main script to run the entire project.
 - 🐍 **[Python Basics](python-basics.md)** — My journey learning Python.
@@ -67,6 +68,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🔌 **[API Specification](api_specification.md)** — RESTful API endpoints for app-server communication.
 - ⏱️ **[Data Synchronization](data_synchronization_fusion.md)** — Time-alignment and fusion of multimodal signals.
 
+
 ### 🧠 AI & Machine Learning
 - 🤖 **[TinyML Classifier](tinyml_classifier.py)** — Machine learning model for arrhythmia detection.
 - 📊 **[TinyML Results](tinyml_results.md)** — Performance of the ML model.
@@ -80,6 +82,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🧠 **[Local LLM Health Reports](local_llm_health_reports.md)** — Privacy-preserving AI interpretation for patients.
 - 🌍 **[Inclusive Data Strategy](inclusive_data_strategy.md)** — Ensuring AI works for diverse body types and real-world conditions.
 - 📐 **[Spatial Signal Modeling](spatial_signal_modeling.md)** — 3D propagation and electrode optimization.
+
 
 ### 🔌 Hardware & Embedded Systems
 - 💻 **[Embedded C Code](embedded_c_code.c)** — C implementation for microcontrollers.
@@ -106,6 +109,8 @@ Here is a categorized guide to what you can find in this repository:
 - 🚨 **[Incident Response Plan](cybersecurity_incident_response.md)** — Protocol for handling data breaches.
 - 🔊 **[Acoustic Sensing](acoustic_sensing_integration.md)** — Sonar-based body tracking for cardiac rehab.
 - 🔄 **[Adaptive Signal Correction](adaptive_signal_correction.md)** — Hardware and software solutions for misplacement.
+- 🧾 **[SBOM & Dependencies](sbom_dependency_management.md)** — Tracking open-source components and security.
+
 
 ### 🩺  Medical & Clinical
 - 🩺 **[Clinical Roadmap](clinical_roadmap.md)** — Steps for clinical validation.
