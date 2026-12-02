@@ -284,3 +284,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `optical_stress_monitoring.md` to explore electrode-free ODA sensing for stress and cardiac care.
 - Created `data_synchronization_fusion.md` to address time-alignment and data fusion for multiple sensors.
 - Created `patient_adherence_gamification.md` to ensure patients actually wear the device and use the app.
+- Created `sbom_dependency_management.md` to ensure software supply chain security and license compliance.
