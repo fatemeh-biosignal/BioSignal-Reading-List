@@ -142,6 +142,7 @@ Here is a categorized guide to what you can find in this repository:
 - 📍 **[Electrode Placement](electrode_placement_guide.md)** — Ensuring correct patch placement to avoid artifacts.
 - ♀️ **[Female Health Strategy](female_health_monitoring_strategy.md)** — Cycle-aware AI for accurate cardiac monitoring in women.
 - 💡 **[Optical Stress Monitoring](optical_stress_monitoring.md)** — Electrode-free stress detection using ODA.
+- 🎮 **[Patient Adherence](patient_adherence_gamification.md)** — Gamification strategy to increase daily device usage.
 
 ### 📊 Business & Commercialization
 - 💼 **[Business Model](business_model.md)** — Value proposition and revenue streams.
