@@ -285,3 +285,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `data_synchronization_fusion.md` to address time-alignment and data fusion for multiple sensors.
 - Created `patient_adherence_gamification.md` to ensure patients actually wear the device and use the app.
 - Created `sbom_dependency_management.md` to ensure software supply chain security and license compliance.
+- Created `generative_ai_data_augmentation.md` to explore using diffusion models for synthetic ECG generation.
