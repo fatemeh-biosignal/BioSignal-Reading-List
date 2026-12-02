@@ -280,3 +280,5 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `inclusive_data_strategy.md` to address AI bias and real-world validation challenges.
 - Created `spatial_signal_modeling.md` to explore mathematical modeling of cardiac signals for wearable patches.
 - Created `defense_prep_qa.md` to prepare for tough questions during the Khwarizmi defense.
+### December 2, 2026
+- Created `optical_stress_monitoring.md` to explore electrode-free ODA sensing for stress and cardiac care.
