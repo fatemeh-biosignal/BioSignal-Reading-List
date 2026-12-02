@@ -65,6 +65,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🏗️ **[Software Design](software_design.md)** — Architecture of the Python modules.
 - 📊 **[Data Dictionary](data_dictionary.md)** — Definitions of all data fields and types.
 - 🔌 **[API Specification](api_specification.md)** — RESTful API endpoints for app-server communication.
+- ⏱️ **[Data Synchronization](data_synchronization_fusion.md)** — Time-alignment and fusion of multimodal signals.
 
 ### 🧠 AI & Machine Learning
 - 🤖 **[TinyML Classifier](tinyml_classifier.py)** — Machine learning model for arrhythmia detection.
