@@ -82,7 +82,8 @@ Here is a categorized guide to what you can find in this repository:
 - 🧠 **[Local LLM Health Reports](local_llm_health_reports.md)** — Privacy-preserving AI interpretation for patients.
 - 🌍 **[Inclusive Data Strategy](inclusive_data_strategy.md)** — Ensuring AI works for diverse body types and real-world conditions.
 - 📐 **[Spatial Signal Modeling](spatial_signal_modeling.md)** — 3D propagation and electrode optimization.
-
+- ✨ **[Generative AI Data](generative_ai_data_augmentation.md)** — Using synthetic data to solve medical data scarcity.
+  
 
 ### 🔌 Hardware & Embedded Systems
 - 💻 **[Embedded C Code](embedded_c_code.c)** — C implementation for microcontrollers.
@@ -149,6 +150,7 @@ Here is a categorized guide to what you can find in this repository:
 - 💡 **[Optical Stress Monitoring](optical_stress_monitoring.md)** — Electrode-free stress detection using ODA.
 - 🎮 **[Patient Adherence](patient_adherence_gamification.md)** — Gamification strategy to increase daily device usage.
 
+
 ### 📊 Business & Commercialization
 - 💼 **[Business Model](business_model.md)** — Value proposition and revenue streams.
 - 📈 **[Business Model Canvas](business_model_canvas.md)** — Visual summary of the model.
@@ -172,6 +174,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🏭 **[Manufacturing Plan](manufacturing_supply_chain.md)** — Sourcing strategy and production phases.
 - 🎤 **[Conference Strategy](startup_conference_strategy.md)** — Plan for attending global startup events (e.g., Slush).
 - 💰 **[Grants & Awards Tracker](grants_and_awards_tracker.md)** — Tracking funding opportunities and filtering them.
+
 
 ### 📚 Research & Publications
 - ✍️ **[Paper Abstract](paper_abstract.md)** — Draft for ICEE 2027.
@@ -199,6 +202,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🛡️ **[Reviewer Rebuttal Plan](reviewer_rebuttal_plan.md)** — Preparation for ICEE peer-review questions.
 - 📊 **[Pitch Deck](khwarizmi_pitch_deck.md)** — Slide-by-slide structure for the Khwarizmi defense.
 - 🛡️ **[Defense Prep Q&A](defense_prep_qa.md)** — Anticipated judge questions and answers.
+
   
 ### 🌍 Community & Standards
 - 🤝 **[Contributing](CONTRIBUTING.md)** — Guidelines for open-source contributions.
@@ -216,6 +220,7 @@ Here is a categorized guide to what you can find in this repository:
 - ⚖️ **[Research Integrity](research_integrity_coi.md)** — COI declaration and ethical standards.
 - 🌐 **[Research Ecosystem](research_data_ecosystem.md)** — Multimodal data integration and open API.
 
+
 ### 📝 General & Notes
 - 📖 **[Glossary](glossary.md)** — Medical and technical terms.
 - 📝 **[Daily Notes](notes.md)** — My daily research thoughts.
@@ -224,6 +229,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🖼️ **[Project Visuals](visuals.md)** — Planned plots.
 - ❓ **[FAQ](faq.md)** — Frequently asked questions.
 - 🚀 **[Pitch Summary](pitch_summary.md)** — Quick overview.
+
 
 ## 🚀 How to Run the Code
 
@@ -238,5 +244,5 @@ If you want to run the Python scripts in this repository:
 
 ## 🌱 Current Status
 - 🧪 Actively building my foundation in Biomedical Signal Processing and embedded systems.
-- 📅 Preparing a research proposal for the Khwarizmi International Award (submission in Fall 2027).
 - 🎤 Preparing a paper for the 33rd Iranian Conference on Electrical Engineering (ICEE 2027) in May 2027.
+- 📅 Preparing a research proposal for the Khwarizmi International Award (submission in Fall 2027).
