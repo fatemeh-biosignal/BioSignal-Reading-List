@@ -140,6 +140,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🩻 **[Wearable Ultrasound](wearable_ultrasound_integration.md)** — Future roadmap for continuous hemodynamic imaging.
 - 📍 **[Electrode Placement](electrode_placement_guide.md)** — Ensuring correct patch placement to avoid artifacts.
 - ♀️ **[Female Health Strategy](female_health_monitoring_strategy.md)** — Cycle-aware AI for accurate cardiac monitoring in women.
+- 💡 **[Optical Stress Monitoring](optical_stress_monitoring.md)** — Electrode-free stress detection using ODA.
 
 ### 📊 Business & Commercialization
 - 💼 **[Business Model](business_model.md)** — Value proposition and revenue streams.
