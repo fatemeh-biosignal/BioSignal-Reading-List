@@ -282,3 +282,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `defense_prep_qa.md` to prepare for tough questions during the Khwarizmi defense.
 ### December 2, 2026
 - Created `optical_stress_monitoring.md` to explore electrode-free ODA sensing for stress and cardiac care.
+- Created `data_synchronization_fusion.md` to address time-alignment and data fusion for multiple sensors.
