@@ -289,3 +289,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 ### December 3, 2026
 - Created `circadian_rhythm_integration.md` to explore the impact of lifestyle timing on cardiac health.
 - Created `cross_platform_mobile_strategy.md` to ensure the app reaches both iOS and Android users.
+- Created `product_data_sheet.md` to provide a quick technical overview for doctors and investors.
