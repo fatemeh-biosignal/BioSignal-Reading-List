@@ -69,6 +69,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🔌 **[API Specification](api_specification.md)** — RESTful API endpoints for app-server communication.
 - ⏱️ **[Data Synchronization](data_synchronization_fusion.md)** — Time-alignment and fusion of multimodal signals.
 - 📱 **[Cross-Platform App](cross_platform_mobile_strategy.md)** — Flutter/React Native strategy for iOS and Android.
+- 🖥️ **[Doctor Dashboard](doctor_web_dashboard_specs.md)** — Web UI and features for cardiologists.
 
 
 ### 🧠 AI & Machine Learning
