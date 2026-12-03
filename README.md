@@ -87,6 +87,7 @@ Here is a categorized guide to what you can find in this repository:
 - 📐 **[Spatial Signal Modeling](spatial_signal_modeling.md)** — 3D propagation and electrode optimization.
 - ✨ **[Generative AI Data](generative_ai_data_augmentation.md)** — Using synthetic data to solve medical data scarcity.
   - 🔍 **[Explainable AI (XAI)](explainable_ai_xai.md)** — Transparency and mathematical explanation of the AI decisions.
+- 🧬 **[AI Drug Response](ai_drug_response_integration.md)** — Monitoring cardiotoxicity using molecular AI and wearables.
 
 
 ### 🔌 Hardware & Embedded Systems
