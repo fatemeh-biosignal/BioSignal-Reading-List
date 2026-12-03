@@ -288,3 +288,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `generative_ai_data_augmentation.md` to explore using diffusion models for synthetic ECG generation.
 ### December 3, 2026
 - Created `circadian_rhythm_integration.md` to explore the impact of lifestyle timing on cardiac health.
+- Created `cross_platform_mobile_strategy.md` to ensure the app reaches both iOS and Android users.
