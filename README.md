@@ -67,6 +67,7 @@ Here is a categorized guide to what you can find in this repository:
 - 📊 **[Data Dictionary](data_dictionary.md)** — Definitions of all data fields and types.
 - 🔌 **[API Specification](api_specification.md)** — RESTful API endpoints for app-server communication.
 - ⏱️ **[Data Synchronization](data_synchronization_fusion.md)** — Time-alignment and fusion of multimodal signals.
+- 📱 **[Cross-Platform App](cross_platform_mobile_strategy.md)** — Flutter/React Native strategy for iOS and Android.
 
 
 ### 🧠 AI & Machine Learning
