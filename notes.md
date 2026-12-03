@@ -292,3 +292,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `product_data_sheet.md` to provide a quick technical overview for doctors and investors.
 - Created `explainable_ai_xai.md` to ensure the AI is not a black box and can be trusted by doctors.
 - Created `doctor_web_dashboard_specs.md` to design the clinical interface for cardiologists.
+- Created `ai_drug_response_integration.md` to bridge the gap between molecular AI (CellGemma) and wearable ECG.
