@@ -151,6 +151,7 @@ Here is a categorized guide to what you can find in this repository:
 - 💡 **[Optical Stress Monitoring](optical_stress_monitoring.md)** — Electrode-free stress detection using ODA.
 - 🎮 **[Patient Adherence](patient_adherence_gamification.md)** — Gamification strategy to increase daily device usage.
 - 🌙 **[Circadian Rhythm Integration](circadian_rhythm_integration.md)** — Time-aware AI for lifestyle and cardiometabolic risk.
+- 🧼 **[Sterilization & Packaging](sterilization_packaging_validation.md)** — EtO sterilization and sterile barrier systems.
 
 
 ### 📊 Business & Commercialization
