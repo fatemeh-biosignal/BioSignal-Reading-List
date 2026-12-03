@@ -291,3 +291,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `cross_platform_mobile_strategy.md` to ensure the app reaches both iOS and Android users.
 - Created `product_data_sheet.md` to provide a quick technical overview for doctors and investors.
 - Created `explainable_ai_xai.md` to ensure the AI is not a black box and can be trusted by doctors.
+- Created `doctor_web_dashboard_specs.md` to design the clinical interface for cardiologists.
