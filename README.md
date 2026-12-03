@@ -85,7 +85,8 @@ Here is a categorized guide to what you can find in this repository:
 - 🌍 **[Inclusive Data Strategy](inclusive_data_strategy.md)** — Ensuring AI works for diverse body types and real-world conditions.
 - 📐 **[Spatial Signal Modeling](spatial_signal_modeling.md)** — 3D propagation and electrode optimization.
 - ✨ **[Generative AI Data](generative_ai_data_augmentation.md)** — Using synthetic data to solve medical data scarcity.
-  
+  - 🔍 **[Explainable AI (XAI)](explainable_ai_xai.md)** — Transparency and mathematical explanation of the AI decisions.
+
 
 ### 🔌 Hardware & Embedded Systems
 - 💻 **[Embedded C Code](embedded_c_code.c)** — C implementation for microcontrollers.
