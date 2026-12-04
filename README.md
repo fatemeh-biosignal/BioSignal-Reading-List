@@ -120,6 +120,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🔄 **[Adaptive Signal Correction](adaptive_signal_correction.md)** — Hardware and software solutions for misplacement.
 - 🧾 **[SBOM & Dependencies](sbom_dependency_management.md)** — Tracking open-source components and security.
 - 🧵 **[Smart Textile & Acoustics](smart_textile_and_acoustic_sensing.md)** — Future of clothing-based heart/lung monitoring.
+- 🧤 **[Haptic Sensing](haptic_sensing_and_clinical_expertise.md)** — Digitizing clinical touch for perfect patch placement.
 
 
 ### 🩺  Medical & Clinical
