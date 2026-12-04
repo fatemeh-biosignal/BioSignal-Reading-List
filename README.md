@@ -43,6 +43,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🏆 **[Khwarizmi Project Summary](khwarizmi_project_summary.md)** — Official one-page summary for the award.
 - 🎯 **[Project Milestones](project_milestones.md)** — Timeline of tangible deliverables.
 - 📄 **[Product Data Sheet](product_data_sheet.md)** — Commercial and technical specifications.
+  - 🗺️ **[Product Evolution Roadmap](product_evolution_roadmap.md)** — Visual timeline from MVP to bioelectronic interventions.
   
 
 ### 💻 Software & Algorithms
