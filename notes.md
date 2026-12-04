@@ -299,3 +299,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `product_evolution_roadmap.md` to visualize the long-term tech and clinical milestones.
 - Created `smart_electrode_array_math.md` to formalize the math behind spatial filtering (as promised!).
 - Created `smart_textile_and_acoustic_sensing.md` to explore acoustic (sound) monitoring and smart clothing.
+- Created `haptic_sensing_and_clinical_expertise.md` to explore smart gloves and tactile feedback in healthcare.
