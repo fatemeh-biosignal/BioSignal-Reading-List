@@ -162,7 +162,8 @@ Here is a categorized guide to what you can find in this repository:
 - 🌙 **[Circadian Rhythm Integration](circadian_rhythm_integration.md)** — Time-aware AI for lifestyle and cardiometabolic risk.
 - 🧼 **[Sterilization & Packaging](sterilization_packaging_validation.md)** — EtO sterilization and sterile barrier systems.
 - 🧠 **[Neuromodulation Strategy](neuromodulation_and_intervention_strategy.md)** — Closed-loop bioelectronic interventions (tVNS).
-  
+- 💊 **[Precision Therapeutics](precision_therapeutics_integration.md)** — Monitoring cardiotoxicity of targeted nanomedicines.
+
 
 ### 📊 Business & Commercialization
 - 💼 **[Business Model](business_model.md)** — Value proposition and revenue streams.
