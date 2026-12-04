@@ -294,3 +294,5 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `doctor_web_dashboard_specs.md` to design the clinical interface for cardiologists.
 - Created `ai_drug_response_integration.md` to bridge the gap between molecular AI (CellGemma) and wearable ECG.
 - Created `time_series_database_architecture.md` to solve the challenge of storing millions of ECG data points.
+### December 4, 2026
+- Created `neuromodulation_and_intervention_strategy.md` to explore closed-loop tVNS stimulation for arrhythmias.
