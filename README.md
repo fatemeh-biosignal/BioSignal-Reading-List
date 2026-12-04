@@ -90,7 +90,8 @@ Here is a categorized guide to what you can find in this repository:
 - ✨ **[Generative AI Data](generative_ai_data_augmentation.md)** — Using synthetic data to solve medical data scarcity.
   - 🔍 **[Explainable AI (XAI)](explainable_ai_xai.md)** — Transparency and mathematical explanation of the AI decisions.
 - 🧬 **[AI Drug Response](ai_drug_response_integration.md)** — Monitoring cardiotoxicity using molecular AI and wearables.
-
+- 📐 **[Electrode Array Math](smart_electrode_array_math.md)** — Linear algebra for spatial filtering and artifact correction.
+  
 
 ### 🔌 Hardware & Embedded Systems
 - 💻 **[Embedded C Code](embedded_c_code.c)** — C implementation for microcontrollers.
