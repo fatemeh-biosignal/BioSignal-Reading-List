@@ -297,3 +297,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 ### December 4, 2026
 - Created `neuromodulation_and_intervention_strategy.md` to explore closed-loop tVNS stimulation for arrhythmias.
 - Created `product_evolution_roadmap.md` to visualize the long-term tech and clinical milestones.
+- Created `smart_electrode_array_math.md` to formalize the math behind spatial filtering (as promised!).
