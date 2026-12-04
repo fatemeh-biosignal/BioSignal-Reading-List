@@ -300,3 +300,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `smart_electrode_array_math.md` to formalize the math behind spatial filtering (as promised!).
 - Created `smart_textile_and_acoustic_sensing.md` to explore acoustic (sound) monitoring and smart clothing.
 - Created `haptic_sensing_and_clinical_expertise.md` to explore smart gloves and tactile feedback in healthcare.
+- Created `precision_therapeutics_integration.md` to connect BioSignal with advanced targeted drug delivery.
