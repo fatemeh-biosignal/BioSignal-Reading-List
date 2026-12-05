@@ -73,6 +73,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🖥️ **[Doctor Dashboard](doctor_web_dashboard_specs.md)** — Web UI and features for cardiologists.
 - 🗄️ **[Time-Series Database](time_series_database_architecture.md)** — Backend storage architecture for high-frequency ECG data.
 - 🔄 **[System Integration Testing](system_integration_testing.md)** — End-to-end testing from patch to doctor's dashboard.
+- ⚙️ **[HW/SW Co-Design](hardware_software_codesign.md)** — Optimizing the trade-offs between hardware and software.
 
 
 ### 🧠 AI & Machine Learning
