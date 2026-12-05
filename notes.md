@@ -302,3 +302,5 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `haptic_sensing_and_clinical_expertise.md` to explore smart gloves and tactile feedback in healthcare.
 - Created `precision_therapeutics_integration.md` to connect BioSignal with advanced targeted drug delivery.
 - Created `system_integration_testing.md` to ensure seamless hardware-to-software integration.
+### December 5, 2026
+- Created `digital_health_landscape.md` to map the 18 wearable categories and position BioSignal.
