@@ -94,6 +94,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🧬 **[AI Drug Response](ai_drug_response_integration.md)** — Monitoring cardiotoxicity using molecular AI and wearables.
 - 📐 **[Electrode Array Math](smart_electrode_array_math.md)** — Linear algebra for spatial filtering and artifact correction.
 - ⚡ **[Edge AI Budget](edge_ai_power_latency_budget.md)** — Power and latency analysis for TinyML on STM32.
+- 〰️ **[Wavelet Feature Engineering](wavelet_feature_engineering.md)** — Mathematical extraction of ECG features.
 
 
 ### 🔌 Hardware & Embedded Systems
