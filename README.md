@@ -165,6 +165,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🧠 **[Neuromodulation Strategy](neuromodulation_and_intervention_strategy.md)** — Closed-loop bioelectronic interventions (tVNS).
 - 💊 **[Precision Therapeutics](precision_therapeutics_integration.md)** — Monitoring cardiotoxicity of targeted nanomedicines.
 - 🩺 **[Clinical Context](clinical_context_integration.md)** — Why data is not a diagnosis without patient context.
+- 🏃‍♂️ **[Digital Phenotyping](digital_phenotyping_active_tasks.md)** — Combining passive sensing with active patient tasks.
 
 
 ### 📊 Business & Commercialization
