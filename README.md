@@ -189,6 +189,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🏭 **[Manufacturing Plan](manufacturing_supply_chain.md)** — Sourcing strategy and production phases.
 - 🎤 **[Conference Strategy](startup_conference_strategy.md)** — Plan for attending global startup events (e.g., Slush).
 - 💰 **[Grants & Awards Tracker](grants_and_awards_tracker.md)** — Tracking funding opportunities and filtering them.
+- 🗺️ **[Digital Health Landscape](digital_health_landscape.md)** — Mapping BioSignal in the wearable ecosystem.
 
 
 ### 📚 Research & Publications
