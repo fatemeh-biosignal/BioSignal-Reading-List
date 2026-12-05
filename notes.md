@@ -306,3 +306,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `digital_health_landscape.md` to map the 18 wearable categories and position BioSignal.
 - Created `clinical_context_integration.md` to ensure AI alerts are contextualized by patient symptoms and activity.
 - Created `digital_phenotyping_active_tasks.md` to integrate breath-hold and stand-up tests into the app.
+- Created `edge_ai_power_latency_budget.md` to prove the feasibility of 3-day battery life with TinyML.
