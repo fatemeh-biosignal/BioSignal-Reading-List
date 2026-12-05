@@ -308,3 +308,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `digital_phenotyping_active_tasks.md` to integrate breath-hold and stand-up tests into the app.
 - Created `edge_ai_power_latency_budget.md` to prove the feasibility of 3-day battery life with TinyML.
 - Created `hardware_software_codesign.md` to document the optimization loop between analog sensing and digital AI.
+- Created `wavelet_feature_engineering.md` to explain the math behind DWT and feature extraction.
