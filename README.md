@@ -169,7 +169,7 @@ Here is a categorized guide to what you can find in this repository:
 - 💊 **[Precision Therapeutics](precision_therapeutics_integration.md)** — Monitoring cardiotoxicity of targeted nanomedicines.
 - 🩺 **[Clinical Context](clinical_context_integration.md)** — Why data is not a diagnosis without patient context.
 - 🏃‍♂️ **[Digital Phenotyping](digital_phenotyping_active_tasks.md)** — Combining passive sensing with active patient tasks.
-
+- 🧠 **[Heart-Brain Axis](heart_brain_axis_monitoring.md)** — Linking cardiac monitoring with neurodegenerative disease detection.
 
 ### 📊 Business & Commercialization
 - 💼 **[Business Model](business_model.md)** — Value proposition and revenue streams.
