@@ -304,3 +304,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `system_integration_testing.md` to ensure seamless hardware-to-software integration.
 ### December 5, 2026
 - Created `digital_health_landscape.md` to map the 18 wearable categories and position BioSignal.
+- Created `clinical_context_integration.md` to ensure AI alerts are contextualized by patient symptoms and activity.
