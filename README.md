@@ -30,6 +30,8 @@ Here is a categorized guide to what you can find in this repository:
 - 🐍 **[Python Basics](python-basics.md)** — My journey learning Python for signal processing.
 - 📉 **[Compressed Sensing Demo](compressed_sensing_demo.py)** — Core algorithm for data compression.
 - 🔄 **[Reconstruction Demo](reconstruction_demo.py)** — Recovering signals from compressed samples.
+- 🧠 **[OMP Algorithm](omp_reconstruction.py)** — Advanced signal reconstruction using Orthogonal Matching Pursuit.
+
 
 
 ### 🧠 AI & Machine Learning
