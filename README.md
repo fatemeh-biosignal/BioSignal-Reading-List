@@ -27,7 +27,7 @@ Here is a categorized guide to what you can find in this repository:
 ### 💻 Software & Algorithms
 *(کدهای پایتون، شبیه‌سازی‌ها، فیلترها، تبدیل موجک، الگوریتم OMP و مستندات نرم‌افزاری)*
 - 📥 **[ECG Simulation](ecg_simulation.py)** — My first Python script for signal simulation.
-
+- 🐍 **[Python Basics](python-basics.md)** — My journey learning Python for signal processing.
 
 
 
