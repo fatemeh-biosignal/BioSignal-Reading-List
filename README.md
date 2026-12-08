@@ -31,7 +31,7 @@ Here is a categorized guide to what you can find in this repository:
 - 📉 **[Compressed Sensing Demo](compressed_sensing_demo.py)** — Core algorithm for data compression.
 - 🔄 **[Reconstruction Demo](reconstruction_demo.py)** — Recovering signals from compressed samples.
 - 🧠 **[OMP Algorithm](omp_reconstruction.py)** — Advanced signal reconstruction using Orthogonal Matching Pursuit.
-
+- 〰️ **[Wavelet Analysis](wavelet_analysis.py)** — Applying Wavelet Transform for signal sparsity.
 
 
 ### 🧠 AI & Machine Learning
