@@ -21,3 +21,5 @@ This file contains public progress notes, general ideas, and reading summaries r
 - Created `reading-log.md` and added the first paper (PhysioEdge) with its summary and abstract.
 ### October 18, 2026
 - Created `python-basics.md` to document my first steps learning Python for signal processing.
+### October 20, 2026
+- Created `compressed_sensing_demo.py` and added matplotlib plotting to visualize the difference between original and compressed signals.
