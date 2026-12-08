@@ -12,7 +12,7 @@ This file contains public progress notes, general ideas, and reading summaries r
 - Investigating edge-AI model optimization techniques (e.g., Quantization).
 
 ## Reading List Updates
-- (Add links to new papers here)
 
 ### October 15, 2026
 - Created `project-idea.md` to define the core problem and solution for the BioSignal project.
+- Created `ecg_simulation.py` to generate synthetic ECG signals and add Gaussian noise.
