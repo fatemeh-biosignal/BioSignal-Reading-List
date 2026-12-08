@@ -1,0 +1,18 @@
+# BioSignal Project Notes
+
+This file contains public progress notes, general ideas, and reading summaries related to the BioSignal project.
+
+## General Progress
+- [ ] Setup public repository structure.
+- [ ] Migrate safe public files from the archive.
+- [ ] Review recent literature on Compressive Sensing for ECG.
+
+## Ideas for Future Work
+- Exploring different low-power SAR ADC architectures.
+- Investigating edge-AI model optimization techniques (e.g., Quantization).
+
+## Reading List Updates
+- (Add links to new papers here)
+
+### October 15, 2026
+- Created `project-idea.md` to define the core problem and solution for the BioSignal project.
