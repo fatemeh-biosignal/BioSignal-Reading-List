@@ -16,9 +16,12 @@ Designing a **low-power wearable ECG monitoring system** using **Compressive Sen
 Here is a categorized guide to what you can find in this repository:
 
 
+
 ### 🚀 Project Overview & Strategy
 *(فایل‌های مربوط به ایده، چشم‌انداز، نقشه راه، خلاصه اجرایی، چک‌لیست خوارزمی و غیره)*
 - 💡 **[Project Idea](project-idea.md)** — Overview of my proposed ECG system.
+
+
 
 
 ### 💻 Software & Algorithms
@@ -26,8 +29,12 @@ Here is a categorized guide to what you can find in this repository:
 - 📥 **[ECG Simulation](ecg_simulation.py)** — My first Python script for signal simulation.
 
 
+
+
 ### 🧠 AI & Machine Learning
 *(مدل‌های TinyML، مدل ریاضی، نتایج هوش مصنوعی، بهینه‌سازی مدل و مفاهیم کلیدی)*
+
+
 
 
 
@@ -36,8 +43,12 @@ Here is a categorized guide to what you can find in this repository:
 
 
 
+
+
 ### 🏥 Medical & Clinical
 *(استانداردهای بالینی، پروتکل کارآزمایی، سفر بیمار، چارچوب اخلاقی، تحلیل ریسک و سونوگرافی پوشیدنی)*
+
+
 
 
 
@@ -46,16 +57,24 @@ Here is a categorized guide to what you can find in this repository:
 
 
 
+
+
 ### 📚 Research & Publications
 *(چکیده مقاله، پیش‌نویس مقاله ICEE، مراجع، پوستر علمی، طرح ارائه و پاسخ به داوران)*
+- 📄 **[Papers List](papers.md)** — A collection of relevant papers on my radar.
+
 
 
 
 ### 🌍 Community & Standards
 *(راهنمای مشارکت، پروتکل‌های امنیتی، تاریخچه تغییرات، استناد و پشته فناوری)*
 
+
+
 ### 📝 General & Notes
 *(واژه‌نامه، یادداشت‌های روزانه، لیست مسابقات هوش مصنوعی و سایر موارد)*
+
+
 
 ## 🌱 Current Status
 - 🧪 Actively building my foundation in Biomedical Signal Processing and embedded systems.
