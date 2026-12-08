@@ -23,3 +23,7 @@ This file contains public progress notes, general ideas, and reading summaries r
 - Created `python-basics.md` to document my first steps learning Python for signal processing.
 ### October 20, 2026
 - Created `compressed_sensing_demo.py` and added matplotlib plotting to visualize the difference between original and compressed signals.
+### October 22, 2026
+- Created `reconstruction_demo.py` to demonstrate how to recover a signal from compressed samples.
+- Learned how `np.interp` works in Python (Linear interpolation for missing points).
+- Note: Linear interpolation is just a temporary placeholder. In the next phase, I will implement the OMP algorithm for more accurate reconstruction.
