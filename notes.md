@@ -27,3 +27,7 @@ This file contains public progress notes, general ideas, and reading summaries r
 - Created `reconstruction_demo.py` to demonstrate how to recover a signal from compressed samples.
 - Learned how `np.interp` works in Python (Linear interpolation for missing points).
 - Note: Linear interpolation is just a temporary placeholder. In the next phase, I will implement the OMP algorithm for more accurate reconstruction.
+- ### October 26, 2026
+- Created `omp_reconstruction.py` to implement the Orthogonal Matching Pursuit (OMP) algorithm.
+- This is a major upgrade from linear interpolation, using least squares optimization to recover the signal.
+- Learned how to use `np.linalg.lstsq` in Python for solving matrix equations.
