@@ -36,7 +36,7 @@ Here is a categorized guide to what you can find in this repository:
 
 ### 🧠 AI & Machine Learning
 *(مدل‌های TinyML، مدل ریاضی، نتایج هوش مصنوعی، بهینه‌سازی مدل و مفاهیم کلیدی)*
-
+- 🧮 **[Math Model](math_model.md)** — Mathematical foundations of Compressive Sensing.
 
 
 
