@@ -29,6 +29,7 @@ Here is a categorized guide to what you can find in this repository:
 - 📥 **[ECG Simulation](ecg_simulation.py)** — My first Python script for signal simulation.
 - 🐍 **[Python Basics](python-basics.md)** — My journey learning Python for signal processing.
 - 📉 **[Compressed Sensing Demo](compressed_sensing_demo.py)** — Core algorithm for data compression.
+- 🔄 **[Reconstruction Demo](reconstruction_demo.py)** — Recovering signals from compressed samples.
 
 
 ### 🧠 AI & Machine Learning
