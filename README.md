@@ -62,7 +62,7 @@ Here is a categorized guide to what you can find in this repository:
 ### 📚 Research & Publications
 *(چکیده مقاله، پیش‌نویس مقاله ICEE، مراجع، پوستر علمی، طرح ارائه و پاسخ به داوران)*
 - 📄 **[Papers List](papers.md)** — A collection of relevant papers on my radar.
-
+- 📚 **[Reading Log](reading-log.md)** — Summaries of papers I have read.
 
 
 
