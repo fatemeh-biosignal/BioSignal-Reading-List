@@ -16,3 +16,4 @@ This file contains public progress notes, general ideas, and reading summaries r
 ### October 15, 2026
 - Created `project-idea.md` to define the core problem and solution for the BioSignal project.
 - Created `ecg_simulation.py` to generate synthetic ECG signals and add Gaussian noise.
+- Created `papers.md` to keep track of relevant scientific papers on CS, ECG, and TinyML.
