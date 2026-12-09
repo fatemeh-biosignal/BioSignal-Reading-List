@@ -37,3 +37,5 @@ This file contains public progress notes, general ideas, and reading summaries r
 ### October 27, 2026
 - Created `wavelet_analysis.py` to apply Discrete Wavelet Transform (DWT) using PyWavelets.
 - Learned how wavelets (like 'db4') make the ECG signal sparse, which is a crucial step before applying Compressive Sensing.
+- ### October 28, 2026
+- Created `tinyml_results.md` to document the ML model's performance, feature importance, and next steps.
