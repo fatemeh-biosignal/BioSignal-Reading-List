@@ -35,6 +35,7 @@ Here is a categorized guide to what you can find in this repository:
 - ⚙️ **[ECG Processor Class](ecg_processor.py)** — Object-Oriented core for signal generation and filtering.
 - 🚀 **[Main Pipeline](main.py)** — The main script to run the entire project from start to finish.
 - ⚙️ **[Requirements](requirements.txt)** — Python dependencies for running the project.
+- 🛠️ **[Setup Guide](setup_guide.md)** — Instructions for setting up the development environment.
 
 
 ### 🧠 AI & Machine Learning
