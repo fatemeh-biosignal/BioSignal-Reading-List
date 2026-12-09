@@ -76,7 +76,7 @@ Here is a categorized guide to what you can find in this repository:
 
 
 ### 📝 General & Notes
-
+- 📖 **[Glossary](glossary.md)** — Definitions of medical and technical terms.
 
 
 
@@ -86,3 +86,16 @@ Here is a categorized guide to what you can find in this repository:
 - 🎤 Preparing a paper for the 33rd Iranian Conference on Electrical Engineering (ICEE 2027) in May 2027.
 
 ## 🚀 How to Run the Code
+If you want to run the Python scripts in this repository:
+
+1. Make sure you have Python installed (version 3.9 or higher is recommended).
+2. Clone this repository:
+   `git clone https://github.com/fatemeh-biosignal/BioSignal-Reading-List.git`
+3. Install the required libraries by running:
+   `pip install -r requirements.txt`
+4. Run the main dashboard script to see the full pipeline:
+   `python main.py`
+5. To test individual modules, you can run:
+   - `python ecg_simulation.py` (Generates a mock ECG signal)
+   - `python compressed_sensing_demo.py` (Demonstrates data compression)
+   - `python wavelet_analysis.py` (Applies Wavelet transform)
