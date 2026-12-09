@@ -55,3 +55,5 @@ This file contains public progress notes, general ideas, and reading summaries r
 - Created `glossary.md` with comprehensive technical and medical terms for better project documentation.
 ### November 4, 2026
 - Created `requirements.txt` listing all necessary Python libraries for signal processing and AI.
+### November 9, 2026
+- Created `setup_guide.md` to ensure the project is reproducible for other developers.
