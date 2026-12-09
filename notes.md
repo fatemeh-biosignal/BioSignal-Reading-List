@@ -48,7 +48,7 @@ This file contains public progress notes, general ideas, and reading summaries r
 ### October 30, 2026
 - Created `main.py`, a central dashboard script that runs the entire pipeline.
 - Integrated the `ECGProcessor` class, signal filtering, and the TinyML Random Forest model into one execution file.
-- - Created `architecture.md` to visualize the data flow from the ECG sensor to the TinyML classifier.
+- Created `architecture.md` to visualize the data flow from the ECG sensor to the TinyML classifier.
 - Used Mermaid syntax in Markdown to generate a professional system architecture diagram.
 ### November 1, 2026
 - Created `future_roadmap.md` outlining the path from software simulation to hardware prototyping and commercialization.
@@ -63,6 +63,6 @@ This file contains public progress notes, general ideas, and reading summaries r
 - This aligns the project with international software engineering standards.
 ### November 6, 2026
 - Created `srs.md` to define functional and non-functional requirements (battery life, latency, privacy).
-- - Created `test_plan.md` to define testing strategies from unit tests to clinical validation.
+- Created `test_plan.md` to define testing strategies from unit tests to clinical validation.
 ### November 9, 2026
 - Created `setup_guide.md` to ensure the project is reproducible for other developers.
