@@ -38,7 +38,7 @@ Here is a categorized guide to what you can find in this repository:
 - ⚙️ **[Requirements](requirements.txt)** — Python dependencies for running the project.
 - 🛠️ **[Setup Guide](setup_guide.md)** — Instructions for setting up the development environment.
 - 📑 **[Documentation](documentation.md)** — Technical overview of all Python modules.
-
+- 🧪 **[Test Plan](test_plan.md)** — Strategy for unit, integration, hardware, and clinical testing.
 
 ### 🧠 AI & Machine Learning
 
