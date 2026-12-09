@@ -75,7 +75,7 @@ Here is a categorized guide to what you can find in this repository:
 
 
 ### 🌍 Community & Standards
-
+- 🤝 **[Contributing](CONTRIBUTING.md)** — Guidelines for open-source contributions.
 
 
 
