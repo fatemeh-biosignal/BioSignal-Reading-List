@@ -34,7 +34,8 @@ Here is a categorized guide to what you can find in this repository:
 - 〰️ **[Wavelet Analysis](wavelet_analysis.py)** — Applying Wavelet Transform for signal sparsity.
 - ⚙️ **[ECG Processor Class](ecg_processor.py)** — Object-Oriented core for signal generation and filtering.
 - 🚀 **[Main Pipeline](main.py)** — The main script to run the entire project from start to finish.
-  
+- ⚙️ **[Requirements](requirements.txt)** — Python dependencies for running the project.
+
 
 ### 🧠 AI & Machine Learning
 
