@@ -48,7 +48,7 @@ Here is a categorized guide to what you can find in this repository:
 
 
 ### 🔌 Hardware & Embedded Systems
-
+- 🔌 **[Hardware Specs](hardware_specs.md)** — Bill of Materials for the physical prototype.
 
 
 
