@@ -45,3 +45,6 @@ This file contains public progress notes, general ideas, and reading summaries r
 ### October 29, 2026
 - Created `ecg_processor.py` to refactor the ECG processing into an Object-Oriented class.
 - This makes the code modular and reusable for future AI and GUI integrations.
+### October 30, 2026
+- Created `main.py`, a central dashboard script that runs the entire pipeline.
+- Integrated the `ECGProcessor` class, signal filtering, and the TinyML Random Forest model into one execution file.
