@@ -50,6 +50,8 @@ This file contains public progress notes, general ideas, and reading summaries r
 - Integrated the `ECGProcessor` class, signal filtering, and the TinyML Random Forest model into one execution file.
 - Created `architecture.md` to visualize the data flow from the ECG sensor to the TinyML classifier.
 - Used Mermaid syntax in Markdown to generate a professional system architecture diagram.
+- Created `hardware_specs.md` outlining the required components for the physical prototype.
+- Selected the AD8232 for the Analog Front-End and STM32 for the core processing unit.
 ### November 1, 2026
 - Created `future_roadmap.md` outlining the path from software simulation to hardware prototyping and commercialization.
 - This document is crucial for the Khwarizmi Award, showing the practical and commercial potential of the project.
