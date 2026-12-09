@@ -37,8 +37,8 @@ Here is a categorized guide to what you can find in this repository:
 ### 🧠 AI & Machine Learning
 
 - 🧮 **[Math Model](math_model.md)** — Mathematical foundations of Compressive Sensing.
+- 🤖 **[TinyML Classifier](tinyml_classifier.py)** — Machine learning model for arrhythmia detection.
 - 📊 **[TinyML Results](tinyml_results.md)** — Performance and analysis of the ML model.
-
 
 
 ### 🔌 Hardware & Embedded Systems
