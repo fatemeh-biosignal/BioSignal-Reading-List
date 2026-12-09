@@ -36,6 +36,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🚀 **[Main Pipeline](main.py)** — The main script to run the entire project from start to finish.
 - ⚙️ **[Requirements](requirements.txt)** — Python dependencies for running the project.
 - 🛠️ **[Setup Guide](setup_guide.md)** — Instructions for setting up the development environment.
+- 📑 **[Documentation](documentation.md)** — Technical overview of all Python modules.
 
 
 ### 🧠 AI & Machine Learning
