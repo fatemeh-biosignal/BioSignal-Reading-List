@@ -60,5 +60,6 @@ This file contains public progress notes, general ideas, and reading summaries r
 - Created `requirements.txt` listing all necessary Python libraries for signal processing and AI.
 ### November 6, 2026
 - Created `srs.md` to define functional and non-functional requirements (battery life, latency, privacy).
+- - Created `test_plan.md` to define testing strategies from unit tests to clinical validation.
 ### November 9, 2026
 - Created `setup_guide.md` to ensure the project is reproducible for other developers.
