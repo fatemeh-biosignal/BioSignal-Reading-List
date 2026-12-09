@@ -32,7 +32,9 @@ Here is a categorized guide to what you can find in this repository:
 - 🔄 **[Reconstruction Demo](reconstruction_demo.py)** — Recovering signals from compressed samples.
 - 🧠 **[OMP Algorithm](omp_reconstruction.py)** — Advanced signal reconstruction using Orthogonal Matching Pursuit.
 - 〰️ **[Wavelet Analysis](wavelet_analysis.py)** — Applying Wavelet Transform for signal sparsity.
+- ⚙️ **[ECG Processor Class](ecg_processor.py)** — Object-Oriented core for signal generation and filtering.
 
+  
 
 ### 🧠 AI & Machine Learning
 
