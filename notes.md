@@ -42,3 +42,6 @@ This file contains public progress notes, general ideas, and reading summaries r
 - Used `scikit-learn` (Random Forest) to classify between Normal and Arrhythmia heartbeats.
 - Note: This is the foundational step for implementing TinyML on a low-power microcontroller.
 - Created `tinyml_results.md` to document the ML model's performance, feature importance, and next steps.
+### October 29, 2026
+- Created `ecg_processor.py` to refactor the ECG processing into an Object-Oriented class.
+- This makes the code modular and reusable for future AI and GUI integrations.
