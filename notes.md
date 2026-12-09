@@ -51,3 +51,5 @@ This file contains public progress notes, general ideas, and reading summaries r
 ### November 1, 2026
 - Created `future_roadmap.md` outlining the path from software simulation to hardware prototyping and commercialization.
 - This document is crucial for the Khwarizmi Award, showing the practical and commercial potential of the project.
+### November 2, 2026
+- Created `glossary.md` with comprehensive technical and medical terms for better project documentation.
