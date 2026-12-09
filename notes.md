@@ -48,6 +48,8 @@ This file contains public progress notes, general ideas, and reading summaries r
 ### October 30, 2026
 - Created `main.py`, a central dashboard script that runs the entire pipeline.
 - Integrated the `ECGProcessor` class, signal filtering, and the TinyML Random Forest model into one execution file.
+- - Created `architecture.md` to visualize the data flow from the ECG sensor to the TinyML classifier.
+- Used Mermaid syntax in Markdown to generate a professional system architecture diagram.
 ### November 1, 2026
 - Created `future_roadmap.md` outlining the path from software simulation to hardware prototyping and commercialization.
 - This document is crucial for the Khwarizmi Award, showing the practical and commercial potential of the project.
