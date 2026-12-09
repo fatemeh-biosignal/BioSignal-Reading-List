@@ -1,6 +1,6 @@
-# Future Roadmap: From Simulation to Commercial Product
+# Future Roadmap: From Simulation to Wearable Device
 
-This document outlines the future phases of the project, moving from software simulation to a real-world wearable medical device.
+This document outlines the future technical phases of the project, moving from software simulation to a real-world wearable device.
 
 ## Phase 1: Software Simulation (Current)
 - [x] Develop ECG signal processing algorithms (Filtering, Compressive Sensing).
@@ -15,11 +15,10 @@ This document outlines the future phases of the project, moving from software si
 
 ## Phase 3: Clinical Validation
 - [ ] Obtain ethical approval for a small clinical trial.
-- [ ] Test the wearable device on 10-20 patients (comparing results with standard hospital ECG).
+- [ ] Test the wearable device on patients (comparing results with standard hospital ECG).
 - [ ] Evaluate accuracy, latency, and battery life in real-world conditions.
 
-## Phase 4: Commercialization & Startup
-- [ ] Apply for a patent for the low-power CS-TinyML algorithm.
-- [ ] Register the device with medical regulatory bodies (e.g., FDA, CE).
-- [ ] Pitch the product to investors to launch a MedTech startup.
-- [ ] Partner with hospitals for mass adoption.
+## Phase 4: Regulatory Compliance
+- [ ] Prepare documentation for medical device regulatory bodies.
+- [ ] Ensure safety and efficacy standards are met.
+- [ ] Prepare the device for hospital use.
