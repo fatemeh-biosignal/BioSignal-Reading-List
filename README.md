@@ -22,6 +22,7 @@ Here is a categorized guide to what you can find in this repository:
 - 💡 **[Project Idea](project-idea.md)** — Overview of my proposed ECG system.
 - 🚀 **[Future Roadmap](future_roadmap.md)** — Path from simulation to a commercial medical device.
 - 🏗️ **[Architecture](architecture.md)** — System architecture diagram (Mermaid).
+- 📋 **[SRS](srs.md)** — Software Requirements Specification.
 
 
 ### 💻 Software & Algorithms
