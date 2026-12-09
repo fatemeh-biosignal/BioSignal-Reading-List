@@ -27,7 +27,7 @@ This file contains public progress notes, general ideas, and reading summaries r
 - Created `reconstruction_demo.py` to demonstrate how to recover a signal from compressed samples.
 - Learned how `np.interp` works in Python (Linear interpolation for missing points).
 - Note: Linear interpolation is just a temporary placeholder. In the next phase, I will implement the OMP algorithm for more accurate reconstruction.
-- ### October 24, 2026
+### October 24, 2026
 - Created `omp_reconstruction.py` to implement the Orthogonal Matching Pursuit (OMP) algorithm.
 - This is a major upgrade from linear interpolation, using least squares optimization to recover the signal.
 - Learned how to use `np.linalg.lstsq` in Python for solving matrix equations.
@@ -37,7 +37,7 @@ This file contains public progress notes, general ideas, and reading summaries r
 ### October 27, 2026
 - Created `wavelet_analysis.py` to apply Discrete Wavelet Transform (DWT) using PyWavelets.
 - Learned how wavelets (like 'db4') make the ECG signal sparse, which is a crucial step before applying Compressive Sensing.
-- ### October 28, 2026
+### October 28, 2026
 - Created `tinyml_classifier.py`, my first Machine Learning model for ECG analysis.
 - Used `scikit-learn` (Random Forest) to classify between Normal and Arrhythmia heartbeats.
 - Note: This is the foundational step for implementing TinyML on a low-power microcontroller.
@@ -58,6 +58,9 @@ This file contains public progress notes, general ideas, and reading summaries r
 - Created `documentation.md` to provide a technical overview of all project modules.
 ### November 4, 2026
 - Created `requirements.txt` listing all necessary Python libraries for signal processing and AI.
+### November 5, 2026
+- Created `CONTRIBUTING.md` to establish open-source guidelines for future collaborators.
+- This aligns the project with international software engineering standards.
 ### November 6, 2026
 - Created `srs.md` to define functional and non-functional requirements (battery life, latency, privacy).
 - - Created `test_plan.md` to define testing strategies from unit tests to clinical validation.
