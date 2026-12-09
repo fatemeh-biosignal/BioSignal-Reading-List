@@ -20,7 +20,7 @@ Here is a categorized guide to what you can find in this repository:
 ### 🚀 Project Overview & Strategy
 
 - 💡 **[Project Idea](project-idea.md)** — Overview of my proposed ECG system.
-
+- 🚀 **[Future Roadmap](future_roadmap.md)** — Path from simulation to a commercial medical device.
 
 
 
