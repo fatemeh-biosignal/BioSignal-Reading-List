@@ -53,6 +53,7 @@ This file contains public progress notes, general ideas, and reading summaries r
 - This document is crucial for the Khwarizmi Award, showing the practical and commercial potential of the project.
 ### November 2, 2026
 - Created `glossary.md` with comprehensive technical and medical terms for better project documentation.
+- Created `documentation.md` to provide a technical overview of all project modules.
 ### November 4, 2026
 - Created `requirements.txt` listing all necessary Python libraries for signal processing and AI.
 ### November 9, 2026
