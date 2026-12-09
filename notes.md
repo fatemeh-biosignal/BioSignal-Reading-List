@@ -58,5 +58,7 @@ This file contains public progress notes, general ideas, and reading summaries r
 - Created `documentation.md` to provide a technical overview of all project modules.
 ### November 4, 2026
 - Created `requirements.txt` listing all necessary Python libraries for signal processing and AI.
+### November 6, 2026
+- Created `srs.md` to define functional and non-functional requirements (battery life, latency, privacy).
 ### November 9, 2026
 - Created `setup_guide.md` to ensure the project is reproducible for other developers.
