@@ -34,6 +34,9 @@ This file contains public progress notes, general ideas, and reading summaries r
 ### October 26, 2026
 - Created `math_model.md` documenting the core mathematical equations of Compressive Sensing (y = Phi * x, L1-minimization).
 - This document will be the theoretical foundation for the OMP algorithm implementation.
+- Created `load_real_data.py` to simulate loading a real MIT-BIH ECG record.
+- The script accounts for the 360 Hz sampling rate used in standard medical datasets.
+- Note: Next step is to integrate the `wfdb` library to read actual PhysioNet data.
 ### October 27, 2026
 - Created `wavelet_analysis.py` to apply Discrete Wavelet Transform (DWT) using PyWavelets.
 - Learned how wavelets (like 'db4') make the ECG signal sparse, which is a crucial step before applying Compressive Sensing.
