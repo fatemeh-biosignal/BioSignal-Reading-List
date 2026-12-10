@@ -42,7 +42,7 @@ Here is a categorized guide to what you can find in this repository:
 - 📥 **[Load Real Data](load_real_data.py)** — Simulating the loading of real MIT-BIH datasets.
 - 🫀 **[Real ECG Analysis](real_ecg_analysis.py)** — Signal filtering and noise removal.
 - 🌊 **[Advanced Filtering](advanced_filtering.py)** — Butterworth bandpass filter for noise reduction.
-
+- ❤️ **[R-Peak Detection](r_peak_detection.py)** — Heart rate calculation and beat detection.
 
 
 ### 🧠 AI & Machine Learning
