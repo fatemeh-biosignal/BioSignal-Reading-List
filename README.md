@@ -93,9 +93,7 @@ Here is a categorized guide to what you can find in this repository:
 
 
 ### 🌍 Community & Standards
-- 🤝 **[Contributing](CONTRIBUTING.md)** — Guidelines for open-source contributions.
-### 🌍 Community & Standards
-- 🤝 **[Contributing](CONTRIBUTING.md)** — Guidelines for open-source contributions.
+- 🤝 **[Contributing](CONTRIBUTING.md)** — Guidelines for open-source contributions..
 - ⚖️ **[Code of Conduct](CODE_OF_CONDUCT.md)** — Community behavior standards.
 - 🛡️ **[Security Policy](SECURITY.md)** — Security measures and vulnerability reporting.
 - 📜 **[Changelog](CHANGELOG.md)** — Project version history and updates.
