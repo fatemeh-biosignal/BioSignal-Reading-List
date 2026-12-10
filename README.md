@@ -74,7 +74,7 @@ Here is a categorized guide to what you can find in this repository:
 
 ### 📊 Business & Commercialization
 - 📊 **[Market Analysis](market_analysis.md)** — Target market and value proposition.
-
+- 📈 **[Business Model Canvas](business_model_canvas.md)** — Visual summary of the startup model.
 
 
 
