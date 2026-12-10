@@ -41,6 +41,8 @@ Here is a categorized guide to what you can find in this repository:
 - 🧪 **[Test Plan](test_plan.md)** — Strategy for unit, integration, hardware, and clinical testing.
 - 📥 **[Load Real Data](load_real_data.py)** — Simulating the loading of real MIT-BIH datasets.
 - 🫀 **[Real ECG Analysis](real_ecg_analysis.py)** — Signal filtering and noise removal.
+- 🌊 **[Advanced Filtering](advanced_filtering.py)** — Butterworth bandpass filter for noise reduction.
+
 
 
 ### 🧠 AI & Machine Learning
