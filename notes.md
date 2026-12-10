@@ -68,5 +68,6 @@ This file contains public progress notes, general ideas, and reading summaries r
 - Created `test_plan.md` to define testing strategies from unit tests to clinical validation.
 ### November 7, 2026
 - Created `hardware_wiring.md` to visualize the connections between the ECG sensor, MCU, and BLE module.
+- Created `hardware_pinout.md` to define the electrical connections for the prototype.
 ### November 9, 2026
 - Created `setup_guide.md` to ensure the project is reproducible for other developers.
