@@ -1,31 +1,21 @@
-# Business Model Canvas
+# Business Model Overview (High-Level)
 
-This document provides a visual summary of the business model for the BioSignal wearable ECG device.
+This document provides a high-level summary of the target market and value proposition for the BioSignal wearable ECG device.
 
 ```mermaid
 mindmap
   root((BioSignal))
     Value Proposition
       Low-cost wearable ECG
-      3-day battery life
-      Privacy-preserving AI
+      Extended battery life
+      Privacy-preserving AI (On-device)
     Customer Segments
       Hospitals & Clinics
       Elderly Care Homes
       High-risk Patients
-    Revenue Streams
-      Hardware Sales
-      Mobile App Subscription
-      Data Licensing (Anonymized)
     Key Activities
       R&D (Hardware & AI)
       Clinical Validation
-      Regulatory Approval
     Key Partners
       Component Suppliers
       Hospitals (for trials)
-      Regulatory Bodies
-    Cost Structure
-      Manufacturing
-      R&D
-      Marketing
