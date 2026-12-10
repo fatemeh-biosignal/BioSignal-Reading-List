@@ -52,7 +52,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🔌 **[Hardware Wiring](hardware_wiring.md)** — Block diagram of hardware connections.
 - 📌 **[Hardware Pinout](hardware_pinout.md)** — Pin mapping between STM32 and AD8232.
 - 🛠️ **[PCB Design Plan](pcb_design_plan.md)** — Roadmap for Altium Designer and hardware layout.
-
+- 💻 **[Embedded C Code](embedded_c_code.c)** — C implementation for microcontrollers (STM32/AVR).
 
 ### 🏥 Medical & Clinical
 
