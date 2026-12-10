@@ -76,3 +76,5 @@ This file contains public progress notes, general ideas, and reading summaries r
 - Created `pcb_design_plan.md` based on my past experience with Altium Designer.
 ### November 9, 2026
 - Created `setup_guide.md` to ensure the project is reproducible for other developers.
+- Created `real_ecg_analysis.py` to simulate real-world ECG data and apply noise filtering.
+- Learned how `np.convolve` works in Python (Moving average filter for noise reduction).
