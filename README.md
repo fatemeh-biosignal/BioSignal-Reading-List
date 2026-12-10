@@ -23,7 +23,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🚀 **[Future Roadmap](future_roadmap.md)** — Path from simulation to a commercial medical device.
 - 🏗️ **[Architecture](architecture.md)** — System architecture diagram (Mermaid).
 - 📋 **[SRS](srs.md)** — Software Requirements Specification.
-
+- ⚠️ **[Limitations & Future Work](limitations_future_work.md)** — Current constraints and next steps.
 
 ### 💻 Software & Algorithms
 
