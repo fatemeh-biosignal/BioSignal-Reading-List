@@ -66,5 +66,7 @@ This file contains public progress notes, general ideas, and reading summaries r
 ### November 6, 2026
 - Created `srs.md` to define functional and non-functional requirements (battery life, latency, privacy).
 - Created `test_plan.md` to define testing strategies from unit tests to clinical validation.
+### November 7, 2026
+- Created `hardware_wiring.md` to visualize the connections between the ECG sensor, MCU, and BLE module.
 ### November 9, 2026
 - Created `setup_guide.md` to ensure the project is reproducible for other developers.
