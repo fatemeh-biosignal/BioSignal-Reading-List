@@ -62,6 +62,8 @@ This file contains public progress notes, general ideas, and reading summaries r
 - Created `glossary.md` with comprehensive technical and medical terms for better project documentation.
 - Created `documentation.md` to provide a technical overview of all project modules.
 - Created `embedded_c_code.c` to demonstrate how the filtering logic can be implemented in C for microcontrollers.
+- Created `r_peak_detection.py` to identify heartbeats using `scipy.signal.find_peaks`.
+- This allows the system to calculate the Heart Rate (BPM) from the ECG signal.
 ### November 4, 2026
 - Created `requirements.txt` listing all necessary Python libraries for signal processing and AI.
 - Created `advanced_filtering.py` using Butterworth bandpass filter for real-world ECG noise reduction.
