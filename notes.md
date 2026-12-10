@@ -102,3 +102,4 @@ This file contains public progress notes, general ideas, and reading summaries r
 ### November 26, 2026
 - Created `wearable_tech_comparison.md` to compare BioSignal with emerging wearables like smart rings.
 - Created `sleep_and_ppg_integration.md` to outline future expansions into sleep and stress monitoring.
+- Created `multimodal_sensing_strategy.md` to outline the integration of PPG and accelerometer data for advanced screening.
