@@ -96,3 +96,5 @@ This file contains public progress notes, general ideas, and reading summaries r
 - Learned how `np.convolve` works in Python (Moving average filter for noise reduction).
 ### November 10, 2026
 - Created `business_model_canvas.md` using Mermaid to visualize the startup model.
+### November 14, 2026
+- Created `system_architecture.md` to provide a unified view of the hardware, software, and AI layers.
