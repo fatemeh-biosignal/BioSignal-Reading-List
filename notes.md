@@ -94,3 +94,5 @@ This file contains public progress notes, general ideas, and reading summaries r
 - Created `setup_guide.md` to ensure the project is reproducible for other developers.
 - Created `real_ecg_analysis.py` to simulate real-world ECG data and apply noise filtering.
 - Learned how `np.convolve` works in Python (Moving average filter for noise reduction).
+### November 10, 2026
+- Created `business_model_canvas.md` using Mermaid to visualize the startup model.
