@@ -55,6 +55,8 @@ This file contains public progress notes, general ideas, and reading summaries r
 - Used Mermaid syntax in Markdown to generate a professional system architecture diagram.
 - Created `hardware_specs.md` outlining the required components for the physical prototype.
 - Selected the AD8232 for the Analog Front-End and STM32 for the core processing unit.
+- Created `graphical_abstract.md` to provide a quick visual overview of the system's data flow.
+- This is a standard requirement for scientific papers and presentations.
 ### November 1, 2026
 - Created `future_roadmap.md` outlining the path from software simulation to hardware prototyping and commercialization.
 - This document is crucial for the Khwarizmi Award, showing the practical and commercial potential of the project.
