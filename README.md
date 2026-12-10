@@ -24,6 +24,8 @@ Here is a categorized guide to what you can find in this repository:
 - 🏗️ **[Architecture](architecture.md)** — System architecture diagram (Mermaid).
 - 📋 **[SRS](srs.md)** — Software Requirements Specification.
 - ⚠️ **[Limitations & Future Work](limitations_future_work.md)** — Current constraints and next steps.
+- 🖼️ **[Graphical Abstract](graphical_abstract.md)** — Visual summary of the project workflow.
+
 
 ### 💻 Software & Algorithms
 
