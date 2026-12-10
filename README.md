@@ -72,6 +72,8 @@ Here is a categorized guide to what you can find in this repository:
 - 💻 **[Embedded C Code](embedded_c_code.c)** — C implementation for microcontrollers (STM32/AVR).
 - 🏗️ **[System Architecture](system_architecture.md)** — High-level overview of HW/SW layers.
 - 🛡️ **[Hardware Security](hardware_security.md)** — Secure boot and tamper detection.
+- 🔧 **[Hardware Assembly Guide](assembly_guide.md)** — Step-by-step procedure for soldering and testing the prototype PCB.
+
 
 
 ### 🏥 Medical & Clinical
@@ -81,6 +83,8 @@ Here is a categorized guide to what you can find in this repository:
 - 🧬 **[Multi-Modal Sensing](multimodal_sensing_strategy.md)** — Future strategy for combining ECG, PPG, and ACC data.
 - 🎧 **[Acoustic Sensing (Sonar)](acoustic_sensing_integration.md)** — Future roadmap for integrating ultrasonic movement tracking.
 - 🔬 **[Advanced Diagnostics](advanced_diagnostics_roadmap.md)** — Long-term vision for expanding to multi-modal medical imaging.
+- 🧬 **[Aptamer Biosensors & Longevity](aptamer_biosensor_longevity.md)** — Future strategy for continuous blood chemistry monitoring using DNA aptamers.
+- 🧪 **[Biocompatibility Testing Plan](biocompatibility_testing_plan.md)** — ISO 10993 testing strategy for prolonged skin contact.
 
   
 
@@ -103,7 +107,9 @@ Here is a categorized guide to what you can find in this repository:
 - 🛡️ **[Security Policy](SECURITY.md)** — Security measures and vulnerability reporting.
 - 📜 **[Changelog](CHANGELOG.md)** — Project version history and updates.
 - 📄 **[License](LICENSE)** — MIT License terms.
+- ✍️ **[Authorship Guidelines](authorship_guidelines.md)** — ICMJE-based criteria for academic papers and patents.
 
+  
 
 ### 📝 General & Notes
 - 📖 **[Glossary](glossary.md)** — Definitions of medical and technical terms.
