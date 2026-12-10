@@ -65,7 +65,7 @@ Here is a categorized guide to what you can find in this repository:
 - 💻 **[Embedded C Code](embedded_c_code.c)** — C implementation for microcontrollers (STM32/AVR).
 
 ### 🏥 Medical & Clinical
-
+- 🏥 **[Clinical & Safety](clinical_safety.md)** — Medical standards (IEC 60601, ISO 10993).
 
 
 
