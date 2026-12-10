@@ -98,3 +98,7 @@ This file contains public progress notes, general ideas, and reading summaries r
 - Created `business_model_canvas.md` using Mermaid to visualize the startup model.
 ### November 14, 2026
 - Created `system_architecture.md` to provide a unified view of the hardware, software, and AI layers.
+- Created `hardware_security.md` to document Secure Boot and hardware encryption.
+### November 26, 2026
+- Created `wearable_tech_comparison.md` to compare BioSignal with emerging wearables like smart rings.
+- Created `sleep_and_ppg_integration.md` to outline future expansions into sleep and stress monitoring.
