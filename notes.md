@@ -66,6 +66,8 @@ This file contains public progress notes, general ideas, and reading summaries r
 - This allows the system to calculate the Heart Rate (BPM) from the ECG signal.
 - Created `heart_rate_alert.py` to define the medical alert logic (Bradycardia < 60 BPM, Tachycardia > 100 BPM).
 - Created `comparison_table.md` to mathematically compare the accuracy and computational cost of Linear Interpolation vs. OMP.
+- Created `limitations_future_work.md` to document the current boundaries of the project and plan the next steps.
+- This shows scientific honesty and a clear vision for the future of the research.
 ### November 4, 2026
 - Created `requirements.txt` listing all necessary Python libraries for signal processing and AI.
 - Created `advanced_filtering.py` using Butterworth bandpass filter for real-world ECG noise reduction.
