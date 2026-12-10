@@ -64,6 +64,7 @@ This file contains public progress notes, general ideas, and reading summaries r
 - Created `embedded_c_code.c` to demonstrate how the filtering logic can be implemented in C for microcontrollers.
 - Created `r_peak_detection.py` to identify heartbeats using `scipy.signal.find_peaks`.
 - This allows the system to calculate the Heart Rate (BPM) from the ECG signal.
+- Created `heart_rate_alert.py` to define the medical alert logic (Bradycardia < 60 BPM, Tachycardia > 100 BPM).
 ### November 4, 2026
 - Created `requirements.txt` listing all necessary Python libraries for signal processing and AI.
 - Created `advanced_filtering.py` using Butterworth bandpass filter for real-world ECG noise reduction.
