@@ -65,6 +65,8 @@ Here is a categorized guide to what you can find in this repository:
 - 📌 **[Hardware Pinout](hardware_pinout.md)** — Pin mapping between STM32 and AD8232.
 - 🛠️ **[PCB Design Plan](pcb_design_plan.md)** — Roadmap for Altium Designer and hardware layout.
 - 💻 **[Embedded C Code](embedded_c_code.c)** — C implementation for microcontrollers (STM32/AVR).
+- 🏗️ **[System Architecture](system_architecture.md)** — High-level overview of HW/SW layers.
+
 
 ### 🏥 Medical & Clinical
 - 🏥 **[Clinical & Safety](clinical_safety.md)** — Medical standards (IEC 60601, ISO 10993).
