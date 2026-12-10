@@ -40,6 +40,7 @@ Here is a categorized guide to what you can find in this repository:
 - 📑 **[Documentation](documentation.md)** — Technical overview of all Python modules.
 - 🧪 **[Test Plan](test_plan.md)** — Strategy for unit, integration, hardware, and clinical testing.
 - 📥 **[Load Real Data](load_real_data.py)** — Simulating the loading of real MIT-BIH datasets.
+- 🫀 **[Real ECG Analysis](real_ecg_analysis.py)** — Signal filtering and noise removal.
 
 
 ### 🧠 AI & Machine Learning
