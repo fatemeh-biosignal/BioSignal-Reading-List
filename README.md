@@ -73,7 +73,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🏥 **[Clinical & Safety](clinical_safety.md)** — Medical standards (IEC 60601, ISO 10993).
 - ⌚ **[Wearable Tech Comparison](wearable_tech_comparison.md)** — Comparing ECG patches with smart rings and watches.
 - 😴 **[Sleep & PPG Integration](sleep_and_ppg_integration.md)** — Roadmap for sleep staging and stress monitoring.
-
+- 🧬 **[Multi-Modal Sensing](multimodal_sensing_strategy.md)** — Future strategy for combining ECG, PPG, and ACC data.
 
 
 ### 📊 Business & Commercialization
