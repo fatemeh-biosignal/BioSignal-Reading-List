@@ -72,6 +72,7 @@ This file contains public progress notes, general ideas, and reading summaries r
 - This shows scientific honesty and a clear vision for the future of the research.
 - Created `performance_evaluation.py` to numerically compare OMP and Linear Interpolation.
 - This provides quantitative proof (MSE) that OMP is superior for signal reconstruction.
+- Created `problem_statement.md` with global statistics (WHO) to highlight the importance of the project.
 ### November 3, 2026
 - Created `market_analysis.md` to define the target audience and value proposition of the device.
 - Created `clinical_safety.md` to document the required medical standards for the device.
