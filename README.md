@@ -45,6 +45,7 @@ Here is a categorized guide to what you can find in this repository:
 - ❤️ **[R-Peak Detection](r_peak_detection.py)** — Heart rate calculation and beat detection.
 - 🚨 **[Heart Rate Alert](heart_rate_alert.py)** — Medical alert logic for Bradycardia and Tachycardia.
 - 📊 **[Comparison Table](comparison_table.md)** — Analysis comparing Linear Interpolation vs. OMP.
+- 📊 **[Performance Evaluation](performance_evaluation.py)** — Comparing OMP vs. Linear Interpolation.
 
 
 ### 🧠 AI & Machine Learning
