@@ -57,7 +57,12 @@ Here is a categorized guide to what you can find in this repository:
 - 🧮 **[Math Model](math_model.md)** — Mathematical foundations of Compressive Sensing.
 - 🤖 **[TinyML Classifier](tinyml_classifier.py)** — Machine learning model for arrhythmia detection.
 - 📊 **[TinyML Results](tinyml_results.md)** — Performance and analysis of the ML model.
+- 🛡️ **[Adversarial ML Defense](adversarial_ml_defense.md)** — Strategies to protect the TinyML model from malicious attacks.
+- 🏆 **[AI Competitions & Datasets](ai_competitions.md)** — Tracking relevant medical AI challenges and public datasets.
+- 💊 **[AI Drug Response & Cardiotoxicity](ai_drug_response_integration.md)** — Future vision for integrating molecular AI with wearable monitoring.
+- 🔄 **[Algorithm Change Protocol](algorithm_change_protocol.md)** — FDA-compliant plan for safely updating the AI model.
 
+  
 
 ### 🔌 Hardware & Embedded Systems
 - 🔌 **[Hardware Specs](hardware_specs.md)** — Bill of Materials for the physical prototype.
