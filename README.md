@@ -66,11 +66,13 @@ Here is a categorized guide to what you can find in this repository:
 - 🛠️ **[PCB Design Plan](pcb_design_plan.md)** — Roadmap for Altium Designer and hardware layout.
 - 💻 **[Embedded C Code](embedded_c_code.c)** — C implementation for microcontrollers (STM32/AVR).
 - 🏗️ **[System Architecture](system_architecture.md)** — High-level overview of HW/SW layers.
+- 🛡️ **[Hardware Security](hardware_security.md)** — Secure boot and tamper detection.
 
 
 ### 🏥 Medical & Clinical
 - 🏥 **[Clinical & Safety](clinical_safety.md)** — Medical standards (IEC 60601, ISO 10993).
-
+- ⌚ **[Wearable Tech Comparison](wearable_tech_comparison.md)** — Comparing ECG patches with smart rings and watches.
+- 😴 **[Sleep & PPG Integration](sleep_and_ppg_integration.md)** — Roadmap for sleep staging and stress monitoring.
 
 
 
