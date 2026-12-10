@@ -26,7 +26,7 @@ Here is a categorized guide to what you can find in this repository:
 - ⚠️ **[Limitations & Future Work](limitations_future_work.md)** — Current constraints and next steps.
 - 🖼️ **[Graphical Abstract](graphical_abstract.md)** — Visual summary of the project workflow.
 - ⚠️ **[Problem Statement](problem_statement.md)** — Global health challenge and our solution.
-
+- 🚀 **[Start Here](START_HERE.md)** — Quick guide for new visitors to navigate the repository.
 
 
 ### 💻 Software & Algorithms
@@ -74,7 +74,10 @@ Here is a categorized guide to what you can find in this repository:
 - ⌚ **[Wearable Tech Comparison](wearable_tech_comparison.md)** — Comparing ECG patches with smart rings and watches.
 - 😴 **[Sleep & PPG Integration](sleep_and_ppg_integration.md)** — Roadmap for sleep staging and stress monitoring.
 - 🧬 **[Multi-Modal Sensing](multimodal_sensing_strategy.md)** — Future strategy for combining ECG, PPG, and ACC data.
+- 🎧 **[Acoustic Sensing (Sonar)](acoustic_sensing_integration.md)** — Future roadmap for integrating ultrasonic movement tracking.
+- 🔬 **[Advanced Diagnostics](advanced_diagnostics_roadmap.md)** — Long-term vision for expanding to multi-modal medical imaging.
 
+  
 
 ### 📊 Business & Commercialization
 - 📊 **[Market Analysis](market_analysis.md)** — Target market and value proposition.
@@ -84,20 +87,24 @@ Here is a categorized guide to what you can find in this repository:
 
 
 ### 📚 Research & Publications
-
 - 📄 **[Papers List](papers.md)** — A collection of relevant papers on my radar.
 - 📚 **[Reading Log](reading-log.md)** — Summaries of papers I have read.
-
+- 📝 **[Citation File](CITATION.cff)** — How to cite this project in academic research.
 
 
 ### 🌍 Community & Standards
 - 🤝 **[Contributing](CONTRIBUTING.md)** — Guidelines for open-source contributions.
-
+### 🌍 Community & Standards
+- 🤝 **[Contributing](CONTRIBUTING.md)** — Guidelines for open-source contributions.
+- ⚖️ **[Code of Conduct](CODE_OF_CONDUCT.md)** — Community behavior standards.
+- 🛡️ **[Security Policy](SECURITY.md)** — Security measures and vulnerability reporting.
+- 📜 **[Changelog](CHANGELOG.md)** — Project version history and updates.
+- 📄 **[License](LICENSE)** — MIT License terms.
 
 
 ### 📝 General & Notes
 - 📖 **[Glossary](glossary.md)** — Definitions of medical and technical terms.
-
+- 🇮🇷 **[Persian README](README.fa.md)** — نسخه فارسی راهنمای پروژه.
 
 
 ## 🌱 Current Status
