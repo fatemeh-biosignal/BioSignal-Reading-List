@@ -69,5 +69,6 @@ This file contains public progress notes, general ideas, and reading summaries r
 ### November 7, 2026
 - Created `hardware_wiring.md` to visualize the connections between the ECG sensor, MCU, and BLE module.
 - Created `hardware_pinout.md` to define the electrical connections for the prototype.
+- Created `pcb_design_plan.md` based on my past experience with Altium Designer.
 ### November 9, 2026
 - Created `setup_guide.md` to ensure the project is reproducible for other developers.
