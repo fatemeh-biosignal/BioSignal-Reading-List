@@ -44,6 +44,8 @@ Here is a categorized guide to what you can find in this repository:
 - 🌊 **[Advanced Filtering](advanced_filtering.py)** — Butterworth bandpass filter for noise reduction.
 - ❤️ **[R-Peak Detection](r_peak_detection.py)** — Heart rate calculation and beat detection.
 - 🚨 **[Heart Rate Alert](heart_rate_alert.py)** — Medical alert logic for Bradycardia and Tachycardia.
+- 📊 **[Comparison Table](comparison_table.md)** — Analysis comparing Linear Interpolation vs. OMP.
+
 
 ### 🧠 AI & Machine Learning
 
