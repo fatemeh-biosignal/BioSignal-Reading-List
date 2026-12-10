@@ -25,6 +25,8 @@ Here is a categorized guide to what you can find in this repository:
 - 📋 **[SRS](srs.md)** — Software Requirements Specification.
 - ⚠️ **[Limitations & Future Work](limitations_future_work.md)** — Current constraints and next steps.
 - 🖼️ **[Graphical Abstract](graphical_abstract.md)** — Visual summary of the project workflow.
+- ⚠️ **[Problem Statement](problem_statement.md)** — Global health challenge and our solution.
+
 
 
 ### 💻 Software & Algorithms
