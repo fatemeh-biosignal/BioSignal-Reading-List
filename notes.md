@@ -74,6 +74,8 @@ This file contains public progress notes, general ideas, and reading summaries r
 - This provides quantitative proof (MSE) that OMP is superior for signal reconstruction.
 ### November 3, 2026
 - Created `market_analysis.md` to define the target audience and value proposition of the device.
+- Created `clinical_safety.md` to document the required medical standards for the device.
+- This ensures the project is aligned with international safety and privacy regulations.
 ### November 4, 2026
 - Created `requirements.txt` listing all necessary Python libraries for signal processing and AI.
 - Created `advanced_filtering.py` using Butterworth bandpass filter for real-world ECG noise reduction.
