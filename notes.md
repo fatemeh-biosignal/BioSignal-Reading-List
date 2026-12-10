@@ -64,6 +64,7 @@ This file contains public progress notes, general ideas, and reading summaries r
 - Created `embedded_c_code.c` to demonstrate how the filtering logic can be implemented in C for microcontrollers.
 ### November 4, 2026
 - Created `requirements.txt` listing all necessary Python libraries for signal processing and AI.
+- Created `advanced_filtering.py` using Butterworth bandpass filter for real-world ECG noise reduction.
 ### November 5, 2026
 - Created `CONTRIBUTING.md` to establish open-source guidelines for future collaborators.
 - This aligns the project with international software engineering standards.
