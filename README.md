@@ -50,7 +50,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🚨 **[Heart Rate Alert](heart_rate_alert.py)** — Medical alert logic for Bradycardia and Tachycardia.
 - 📊 **[Comparison Table](comparison_table.md)** — Analysis comparing Linear Interpolation vs. OMP.
 - 📊 **[Performance Evaluation](performance_evaluation.py)** — Comparing OMP vs. Linear Interpolation.
-
+- 🌐 **[API Specification](api_specification.md)** — RESTful API design for mobile and doctor dashboard communication.
 
 ### 🧠 AI & Machine Learning
 
@@ -73,7 +73,8 @@ Here is a categorized guide to what you can find in this repository:
 - 🏗️ **[System Architecture](system_architecture.md)** — High-level overview of HW/SW layers.
 - 🛡️ **[Hardware Security](hardware_security.md)** — Secure boot and tamper detection.
 - 🔧 **[Hardware Assembly Guide](assembly_guide.md)** — Step-by-step procedure for soldering and testing the prototype PCB.
-
+- 🩻 **[Wearable Ultrasound Integration](wearable_ultrasound_integration.md)** — Future roadmap for MEMS PMUT arrays.
+- 🩹 **[Gel-Free Ultrasound Patch](gel_free_ultrasound_patch.md)** — Integrating MIT's breakthrough in elastomer-based acoustic coupling.
 
 
 ### 🏥 Medical & Clinical
