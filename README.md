@@ -27,7 +27,10 @@ Here is a categorized guide to what you can find in this repository:
 - 🖼️ **[Graphical Abstract](graphical_abstract.md)** — Visual summary of the project workflow.
 - ⚠️ **[Problem Statement](problem_statement.md)** — Global health challenge and our solution.
 - 🚀 **[Start Here](START_HERE.md)** — Quick guide for new visitors to navigate the repository.
-
+- 📊 **[Executive Summary](executive_summary.md)** — High-level overview of the problem, solution, and goals.
+- 🗺️ **[Future Roadmap (Public)](future_roadmap.md)** — Technical phases from simulation to a wearable device.
+- 🌐 **[Emerging Tech Integration](emerging_tech_integration.md)** — Future integration with Generative AI, 6G, and Digital Twins.
+  
 
 ### 💻 Software & Algorithms
 
@@ -63,7 +66,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🧪 **[Data Annotation Strategy](data_annotation_strategy.md)** — AAMI standards and ground truth labeling.
 - 🌐 **[Data Availability Statement](data_availability.md)** — Open science and data sharing policies.
 - 🎬 **[Demo Video Script](demo_script.md)** — Script for the 2-minute project presentation.
-
+- 🖥️ **[Doctor Web Dashboard Specs](doctor_web_dashboard_specs.md)** — UI/UX specifications for the clinical dashboard.
 
 
   
@@ -93,6 +96,9 @@ Here is a categorized guide to what you can find in this repository:
 - 🔍 **[Board Test Plan](board_test_plan.md)** — Step-by-step procedure for testing the PCB prototype.
 - 📋 **[Hardware Components (MVP)](bom_estimate.md)** — List of standard components used in the prototype.
 - ⚡ **[Hardware Block Diagram](circuit_schematic.md)** — High-level schematic of electronic connections.
+- ⚡ **[Edge AI Power & Latency Budget](edge_ai_power_latency_budget.md)** — Quantitative analysis of power consumption and inference latency.
+  
+
 
 ### 🏥 🩺  Medical & Clinical
 - 🏥 **[Clinical & Safety](clinical_safety.md)** — Medical standards (IEC 60601, ISO 10993).
@@ -114,7 +120,11 @@ Here is a categorized guide to what you can find in this repository:
 - 🏁 **[Conclusion](conclusion.md)** — Summary of project achievements.
 - 🏆 **[Scientific & Engineering Contributions](contributions.md)** — Key contributions to the field.
 - 🩺 **[Clinical Validation Roadmap](clinical_roadmap.md)** — General steps for bench testing, pre-clinical, and clinical trials.
-  
+- 🧠 **[Digital Phenotyping & Active Tasks](digital_phenotyping_active_tasks.md)** — Strategy for combining passive monitoring with active patient tasks.
+- 🦾 **[EMG Gesture Control](emg_gesture_control.md)** — Assistive technology and emergency triggers using muscle signals.
+- ⚖️ **[Ethical Framework](ethical_framework.md)** — Ethical principles for AI in healthcare.
+
+
 
 ### 📊 Business & Commercialization
 - 📊 **[Market Analysis](market_analysis.md)** — Target market and value proposition.
@@ -123,7 +133,9 @@ Here is a categorized guide to what you can find in this repository:
 - 📈 **[Business Model Overview](business_model_canvas.md)** — High-level value proposition and target customers.
 - ⚖️ **[Competitive Analysis](competitive_analysis.md)** — Comparison with existing market solutions.
 - 📊 **[Cost-Benefit Analysis](cost_benefit_analysis.md)** — High-level economic feasibility of BioSignal.
+- 🌍 **[Digital Health Landscape](digital_health_landscape.md)** — Positioning BioSignal within the 18 categories of wearable health trackers.
 
+  
   
 ### 📚 Research & Publications
 - 📄 **[Papers List](papers.md)** — A collection of relevant papers on my radar.
@@ -138,7 +150,7 @@ Here is a categorized guide to what you can find in this repository:
 - 📜 **[Changelog](CHANGELOG.md)** — Project version history and updates.
 - 📄 **[License](LICENSE)** — MIT License terms.
 - ✍️ **[Authorship Guidelines](authorship_guidelines.md)** — ICMJE-based criteria for academic papers and patents.
-
+- 🌱 **[Environmental Impact & Sustainability Plan](environmental_impact_plan.md)** — Green MedTech strategy and e-waste reduction.
   
 
 ### 📝 General & Notes
