@@ -340,5 +340,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `emg_gesture_control_assistive_tech.md` to explore EMG gesture SOS for cardiac emergencies.
 - Created `adaptive_closed_loop_neuromodulation.md` to explore physiology-driven, adaptive neural stimulation.
 - Created `biohybrid_implants_cell_therapy.md` to explore cell encapsulation and biological closed-loop systems.
-### December 8, 2026
-- Created `patent_disclosure.md` to formally draft the claims for the BioSignal patent.
+
