@@ -54,6 +54,17 @@ Here is a categorized guide to what you can find in this repository:
 - 🐛 **[Bug Report Template](bug_report_template.md)** — Standard template for reporting issues.
 - ⚙️ **[Control System & State Machine](control_system.md)** — Logic and power management strategy for the wearable device.
 - 📱 **[Cross-Platform Mobile Strategy](cross_platform_mobile_strategy.md)** — Strategy for iOS and Android app development.
+- 🛡️ **[Cybersecurity Threat Model (STRIDE)](cybersecurity_threat_model.md)** — Threat analysis and mitigation strategies.
+- 📊 **[Data Dictionary](data_dictionary.md)** — Database schema and data types.
+- 🔄 **[Data Flow Sequence](data_flow_sequence.md)** — Mermaid diagram of hardware-software interaction.
+- 📋 **[Data Management Plan](data_management_plan.md)** — Data storage and privacy policies.
+- 🛡️ **[Data Privacy Impact Assessment](data_privacy_impact_assessment.md)** — GDPR compliance and privacy-by-design.
+- 🔗 **[Data Synchronization & Fusion](data_synchronization_fusion.md)** — Architecture for aligning multi-modal sensor data.
+- 🧪 **[Data Annotation Strategy](data_annotation_strategy.md)** — AAMI standards and ground truth labeling.
+- 🌐 **[Data Availability Statement](data_availability.md)** — Open science and data sharing policies.
+- 🎬 **[Demo Video Script](demo_script.md)** — Script for the 2-minute project presentation.
+
+
 
   
 ### 🧠 AI & Machine Learning
