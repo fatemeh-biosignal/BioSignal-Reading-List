@@ -52,6 +52,8 @@ Here is a categorized guide to what you can find in this repository:
 - 📊 **[Performance Evaluation](performance_evaluation.py)** — Comparing OMP vs. Linear Interpolation.
 - 🌐 **[API Specification](api_specification.md)** — RESTful API design for mobile and doctor dashboard communication.
 - 🐛 **[Bug Report Template](bug_report_template.md)** — Standard template for reporting issues.
+- ⚙️ **[Control System & State Machine](control_system.md)** — Logic and power management strategy for the wearable device.
+- 📱 **[Cross-Platform Mobile Strategy](cross_platform_mobile_strategy.md)** — Strategy for iOS and Android app development.
 
   
 ### 🧠 AI & Machine Learning
@@ -94,6 +96,13 @@ Here is a categorized guide to what you can find in this repository:
 - 🧬 **[Chemo-Physical Hybrid Platform](chemo_physical_platform.md)** — Future vision for sweat-based biosensors.
 - ⏰ **[Circadian Rhythm Integration](circadian_rhythm_integration.md)** — Lifestyle and 24-hour rhythm tracking.
 - 🩺 **[Clinical Validation Roadmap](clinical_roadmap.md)** — General steps for bench testing, pre-clinical, and clinical trials.
+- 🩺 **[Clinical Validation Gap](clinical_validation_gap.md)** — Addressing the gap in consumer wearable validation.
+- 📋 **[Clinical Validation Roadmap](clinical_roadmap.md)** — General steps for clinical testing.
+- 📊 **[Cost-Benefit Analysis](cost_benefit_analysis.md)** — High-level economic feasibility of BioSignal.
+- 💡 **[Key Concepts](concepts.md)** — Core technical and medical concepts.
+- 🏁 **[Conclusion](conclusion.md)** — Summary of project achievements.
+- 🏆 **[Scientific & Engineering Contributions](contributions.md)** — Key contributions to the field.
+- 🩺 **[Clinical Validation Roadmap](clinical_roadmap.md)** — General steps for bench testing, pre-clinical, and clinical trials.
   
 
 ### 📊 Business & Commercialization
@@ -101,8 +110,10 @@ Here is a categorized guide to what you can find in this repository:
 - 📈 **[Business Model Canvas](business_model_canvas.md)** — Visual summary of the startup model.
 - 🫀 **[Cardiovascular Tech Landscape](cardiovascular_tech_landscape.md)** — Positioning BioSignal within the MedTech ecosystem.
 - 📈 **[Business Model Overview](business_model_canvas.md)** — High-level value proposition and target customers.
+- ⚖️ **[Competitive Analysis](competitive_analysis.md)** — Comparison with existing market solutions.
+- 📊 **[Cost-Benefit Analysis](cost_benefit_analysis.md)** — High-level economic feasibility of BioSignal.
 
-
+  
 ### 📚 Research & Publications
 - 📄 **[Papers List](papers.md)** — A collection of relevant papers on my radar.
 - 📚 **[Reading Log](reading-log.md)** — Summaries of papers I have read.
