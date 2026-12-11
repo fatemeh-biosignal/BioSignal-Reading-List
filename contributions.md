@@ -11,7 +11,7 @@ This document summarizes the key contributions of the BioSignal project to the f
 - **Comparative Analysis:** We provide a detailed comparison between OMP reconstruction and Linear Interpolation, proving the superiority of OMP in preserving diagnostic information.
 
 ## 3. Clinical Contributions
-- **Low-Cost Solution for Developing Countries:** The project proposes a medical-grade ECG patch with an estimated prototype cost of ~$33, making continuous cardiac monitoring accessible to low-income patients.
+- **Low-Cost Solution for Developing Countries:** The project proposes a medical-grade ECG patch with a cost-effective design, making continuous cardiac monitoring accessible to low-income patients.
 - **Privacy-Preserving Design:** By keeping the AI inference on the device, we eliminate the need to transmit sensitive patient data to the cloud.
 
 ## 4. Open Science Contributions
