@@ -51,7 +51,9 @@ Here is a categorized guide to what you can find in this repository:
 - 📊 **[Comparison Table](comparison_table.md)** — Analysis comparing Linear Interpolation vs. OMP.
 - 📊 **[Performance Evaluation](performance_evaluation.py)** — Comparing OMP vs. Linear Interpolation.
 - 🌐 **[API Specification](api_specification.md)** — RESTful API design for mobile and doctor dashboard communication.
+- 🐛 **[Bug Report Template](bug_report_template.md)** — Standard template for reporting issues.
 
+  
 ### 🧠 AI & Machine Learning
 
 - 🧮 **[Math Model](math_model.md)** — Mathematical foundations of Compressive Sensing.
@@ -75,9 +77,11 @@ Here is a categorized guide to what you can find in this repository:
 - 🔧 **[Hardware Assembly Guide](assembly_guide.md)** — Step-by-step procedure for soldering and testing the prototype PCB.
 - 🩻 **[Wearable Ultrasound Integration](wearable_ultrasound_integration.md)** — Future roadmap for MEMS PMUT arrays.
 - 🩹 **[Gel-Free Ultrasound Patch](gel_free_ultrasound_patch.md)** — Integrating MIT's breakthrough in elastomer-based acoustic coupling.
+- 🔍 **[Board Test Plan](board_test_plan.md)** — Step-by-step procedure for testing the PCB prototype.
+- 📋 **[Hardware Components (MVP)](bom_estimate.md)** — List of standard components used in the prototype.
+- ⚡ **[Hardware Block Diagram](circuit_schematic.md)** — High-level schematic of electronic connections.
 
-
-### 🏥 Medical & Clinical
+### 🏥 🩺  Medical & Clinical
 - 🏥 **[Clinical & Safety](clinical_safety.md)** — Medical standards (IEC 60601, ISO 10993).
 - ⌚ **[Wearable Tech Comparison](wearable_tech_comparison.md)** — Comparing ECG patches with smart rings and watches.
 - 😴 **[Sleep & PPG Integration](sleep_and_ppg_integration.md)** — Roadmap for sleep staging and stress monitoring.
@@ -86,14 +90,17 @@ Here is a categorized guide to what you can find in this repository:
 - 🔬 **[Advanced Diagnostics](advanced_diagnostics_roadmap.md)** — Long-term vision for expanding to multi-modal medical imaging.
 - 🧬 **[Aptamer Biosensors & Longevity](aptamer_biosensor_longevity.md)** — Future strategy for continuous blood chemistry monitoring using DNA aptamers.
 - 🧪 **[Biocompatibility Testing Plan](biocompatibility_testing_plan.md)** — ISO 10993 testing strategy for prolonged skin contact.
-
+- 🩺 **[Clinical Context Integration](clinical_context_integration.md)** — Importance of context in AI diagnostics.
+- 🧬 **[Chemo-Physical Hybrid Platform](chemo_physical_platform.md)** — Future vision for sweat-based biosensors.
+- ⏰ **[Circadian Rhythm Integration](circadian_rhythm_integration.md)** — Lifestyle and 24-hour rhythm tracking.
+- 🩺 **[Clinical Validation Roadmap](clinical_roadmap.md)** — General steps for bench testing, pre-clinical, and clinical trials.
   
 
 ### 📊 Business & Commercialization
 - 📊 **[Market Analysis](market_analysis.md)** — Target market and value proposition.
 - 📈 **[Business Model Canvas](business_model_canvas.md)** — Visual summary of the startup model.
-
-
+- 🫀 **[Cardiovascular Tech Landscape](cardiovascular_tech_landscape.md)** — Positioning BioSignal within the MedTech ecosystem.
+- 📈 **[Business Model Overview](business_model_canvas.md)** — High-level value proposition and target customers.
 
 
 ### 📚 Research & Publications
