@@ -30,7 +30,11 @@ Here is a categorized guide to what you can find in this repository:
 - 📊 **[Executive Summary](executive_summary.md)** — High-level overview of the problem, solution, and goals.
 - 🗺️ **[Future Roadmap (Public)](future_roadmap.md)** — Technical phases from simulation to a wearable device.
 - 🌐 **[Emerging Tech Integration](emerging_tech_integration.md)** — Future integration with Generative AI, 6G, and Digital Twins.
-  
+  - 📄 **[Project Fact Sheet](fact_sheet.md)** — Quick overview of the project, metrics, and tech stack.
+- ❓ **[FAQ](faq.md)** — Frequently asked questions about the project.
+- 🚀 **[Future Features](future_features.md)** — Roadmap for Version 2.0 and beyond.
+
+
 
 ### 💻 Software & Algorithms
 
@@ -67,6 +71,8 @@ Here is a categorized guide to what you can find in this repository:
 - 🌐 **[Data Availability Statement](data_availability.md)** — Open science and data sharing policies.
 - 🎬 **[Demo Video Script](demo_script.md)** — Script for the 2-minute project presentation.
 - 🖥️ **[Doctor Web Dashboard Specs](doctor_web_dashboard_specs.md)** — UI/UX specifications for the clinical dashboard.
+- 🛠️ **[Experimental Setup](experimental_setup.md)** — Hardware and software environment used for simulations.
+- 🧠 **[Explainable AI (XAI)](explainable_ai_xai.md)** — Strategy for transparent and explainable AI in diagnostics.
 
 
   
@@ -123,6 +129,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🧠 **[Digital Phenotyping & Active Tasks](digital_phenotyping_active_tasks.md)** — Strategy for combining passive monitoring with active patient tasks.
 - 🦾 **[EMG Gesture Control](emg_gesture_control.md)** — Assistive technology and emergency triggers using muscle signals.
 - ⚖️ **[Ethical Framework](ethical_framework.md)** — Ethical principles for AI in healthcare.
+- 👩‍⚕️ **[Female Health Monitoring](female_health_monitoring.md)** — Cycle-aware AI for equitable cardiac monitoring.
 
 
 
