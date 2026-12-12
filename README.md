@@ -141,6 +141,7 @@ Here is a categorized guide to what you can find in this repository:
 - ⚖️ **[Competitive Analysis](competitive_analysis.md)** — Comparison with existing market solutions.
 - 📊 **[Cost-Benefit Analysis](cost_benefit_analysis.md)** — High-level economic feasibility of BioSignal.
 - 🌍 **[Digital Health Landscape](digital_health_landscape.md)** — Positioning BioSignal within the 18 categories of wearable health trackers.
+- 💰 **[Funding Strategy Overview](fundraising_Strategy.md)** — High-level funding requirements and roadmap.
 
   
   
