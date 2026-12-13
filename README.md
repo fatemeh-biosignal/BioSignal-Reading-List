@@ -36,6 +36,11 @@ Here is a categorized guide to what you can find in this repository:
 - 🔮 **[Future MedTech Trends](future_medtech_trends.md)** — Integration with targeted drug delivery and microrobotics.
 - 🚀 **[Future Work](future_work.md)** — Planned R&D directions and enhancements.
 - 🧬 **[Generative AI for Data Augmentation](generative_ai_data_augmentation.md)** — Using synthetic data to overcome scarcity.
+- 🧠 **[Heart-Brain Axis](heart_brain_axis_monitoring.md)** — Future roadmap for neurodegenerative disease monitoring.
+- 💡 **[Project Brainstorming](project_brainstorming.md)** — Future technical enhancements and ideas.
+- 🏆 **[Innovation & Novelty Statement](innovation_statement.md)** — Core innovations and contributions.
+- 📄 **[Khwarizmi Readiness Checklist](khwarizmi_checklist.md)** — Preparation status for the award.
+
 
 
 ### 💻 Software & Algorithms
@@ -75,7 +80,12 @@ Here is a categorized guide to what you can find in this repository:
 - 🖥️ **[Doctor Web Dashboard Specs](doctor_web_dashboard_specs.md)** — UI/UX specifications for the clinical dashboard.
 - 🛠️ **[Experimental Setup](experimental_setup.md)** — Hardware and software environment used for simulations.
 - 🧠 **[Explainable AI (XAI)](explainable_ai_xai.md)** — Strategy for transparent and explainable AI in diagnostics.
+- 🛠️ **[Hardware-Software Co-Design](hardware_software_codesign.md)** — System optimization strategy.
+- ⚖️ **[Software Lifecycle (IEC 62304)](iec_62304_software_lifecycle.md)** — Medical device compliance.
+- 📊 **[Project Visuals](project_visuals.md)** — Description of the generated plots.
+- 📚 **[Journal Submission Guide](journal_submission_guide.md)** — Future publication strategy.
 
+  
 
   
 ### 🧠 AI & Machine Learning
@@ -105,7 +115,9 @@ Here is a categorized guide to what you can find in this repository:
 - 📋 **[Hardware Components (MVP)](bom_estimate.md)** — List of standard components used in the prototype.
 - ⚡ **[Hardware Block Diagram](circuit_schematic.md)** — High-level schematic of electronic connections.
 - ⚡ **[Edge AI Power & Latency Budget](edge_ai_power_latency_budget.md)** — Quantitative analysis of power consumption and inference latency.
-  
+  - 🔧 **[Hardware Debugging Guide](hardware_debugging_Guide.md)** — Troubleshooting steps for the prototype.
+- 📊 **[Hardware Validation Metrics](hardware_validation_metrics.md)** — Testing standards and metrics.
+
 
 
 ### 🏥 🩺  Medical & Clinical
@@ -132,6 +144,9 @@ Here is a categorized guide to what you can find in this repository:
 - 🦾 **[EMG Gesture Control](emg_gesture_control.md)** — Assistive technology and emergency triggers using muscle signals.
 - ⚖️ **[Ethical Framework](ethical_framework.md)** — Ethical principles for AI in healthcare.
 - 👩‍⚕️ **[Female Health Monitoring](female_health_monitoring.md)** — Cycle-aware AI for equitable cardiac monitoring.
+- 🦳 **[Haptic Sensing (Clinical Exp)](haptic_sensing_and_clinical_exp.md)** — Digitizing clinical expertise.
+- 👵 **[Healthy Ageing & Prevention](healthy_ageing_prevention.md)** — Preventive healthcare for the elderly.
+- 🌍 **[Inclusive Data Strategy](inclusive_data_strategy.md)** — Ensuring unbiased AI across demographics.
 
 
 
