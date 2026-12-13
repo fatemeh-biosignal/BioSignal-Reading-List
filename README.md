@@ -33,7 +33,9 @@ Here is a categorized guide to what you can find in this repository:
   - 📄 **[Project Fact Sheet](fact_sheet.md)** — Quick overview of the project, metrics, and tech stack.
 - ❓ **[FAQ](faq.md)** — Frequently asked questions about the project.
 - 🚀 **[Future Features](future_features.md)** — Roadmap for Version 2.0 and beyond.
-
+- 🔮 **[Future MedTech Trends](future_medtech_trends.md)** — Integration with targeted drug delivery and microrobotics.
+- 🚀 **[Future Work](future_work.md)** — Planned R&D directions and enhancements.
+- 🧬 **[Generative AI for Data Augmentation](generative_ai_data_augmentation.md)** — Using synthetic data to overcome scarcity.
 
 
 ### 💻 Software & Algorithms
@@ -142,7 +144,7 @@ Here is a categorized guide to what you can find in this repository:
 - 📊 **[Cost-Benefit Analysis](cost_benefit_analysis.md)** — High-level economic feasibility of BioSignal.
 - 🌍 **[Digital Health Landscape](digital_health_landscape.md)** — Positioning BioSignal within the 18 categories of wearable health trackers.
 - 💰 **[Funding Strategy Overview](fundraising_Strategy.md)** — High-level funding requirements and roadmap.
-
+- 🎯 **[Go-to-Market Strategy (Overview)](go_to_market_overview.md)** — High-level launch and commercialization plan.
   
   
 ### 📚 Research & Publications
