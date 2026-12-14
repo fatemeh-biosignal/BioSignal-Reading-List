@@ -30,7 +30,7 @@ Here is a categorized guide to what you can find in this repository:
 - 📊 **[Executive Summary](executive_summary.md)** — High-level overview of the problem, solution, and goals.
 - 🗺️ **[Future Roadmap (Public)](future_roadmap.md)** — Technical phases from simulation to a wearable device.
 - 🌐 **[Emerging Tech Integration](emerging_tech_integration.md)** — Future integration with Generative AI, 6G, and Digital Twins.
-  - 📄 **[Project Fact Sheet](fact_sheet.md)** — Quick overview of the project, metrics, and tech stack.
+- 📄 **[Project Fact Sheet](fact_sheet.md)** — Quick overview of the project, metrics, and tech stack.
 - ❓ **[FAQ](faq.md)** — Frequently asked questions about the project.
 - 🚀 **[Future Features](future_features.md)** — Roadmap for Version 2.0 and beyond.
 - 🔮 **[Future MedTech Trends](future_medtech_trends.md)** — Integration with targeted drug delivery and microrobotics.
