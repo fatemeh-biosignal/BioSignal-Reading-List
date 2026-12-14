@@ -40,6 +40,10 @@ Here is a categorized guide to what you can find in this repository:
 - 💡 **[Project Brainstorming](project_brainstorming.md)** — Future technical enhancements and ideas.
 - 🏆 **[Innovation & Novelty Statement](innovation_statement.md)** — Core innovations and contributions.
 - 📄 **[Khwarizmi Readiness Checklist](khwarizmi_checklist.md)** — Preparation status for the award.
+- 📄 **[Project Summary (Public)](project_summary_public.md)** — High-level public summary of BioSignal.
+- 📚 **[Literature Review](literature_review.md)** — Summary of existing research and the identified research gap.
+- ⚙️ **[Methodology](methodology.md)** — Step-by-step pipeline from data acquisition to classification.
+- 🌐 **[Master Tech Stack](master_tech_stack.md)** — Comprehensive overview of hardware, software, and tools.
 
 
 
@@ -84,7 +88,10 @@ Here is a categorized guide to what you can find in this repository:
 - ⚖️ **[Software Lifecycle (IEC 62304)](iec_62304_software_lifecycle.md)** — Medical device compliance.
 - 📊 **[Project Visuals](project_visuals.md)** — Description of the generated plots.
 - 📚 **[Journal Submission Guide](journal_submission_guide.md)** — Future publication strategy.
-
+- 🧭 **[OMP Algorithm Flowchart](omp_flowchart.md)** — Step-by-step Mermaid diagram of OMP reconstruction.
+- 📈 **[MLOps & Model Monitoring Plan](mlops_monitoring_plan.md)** — Post-deployment monitoring for SaMD compliance.
+- 📱 **[Mobile App Integration (BLE)](mobile_app_integration.md)** — BLE communication protocol and app features.
+- 🎨 **[Mobile App UI/UX Design](mobile_app_ui_design.md)** — Patient and doctor dashboard interface specifications.
   
 
   
@@ -97,7 +104,8 @@ Here is a categorized guide to what you can find in this repository:
 - 🏆 **[AI Competitions & Datasets](ai_competitions.md)** — Tracking relevant medical AI challenges and public datasets.
 - 💊 **[AI Drug Response & Cardiotoxicity](ai_drug_response_integration.md)** — Future vision for integrating molecular AI with wearable monitoring.
 - 🔄 **[Algorithm Change Protocol](algorithm_change_protocol.md)** — FDA-compliant plan for safely updating the AI model.
-
+- 🃏 **[Model Card (TinyML Classifier)](model_card.md)** — Transparency documentation for the Random Forest classifier.
+- 🗣️ **[Local LLMs for Health Reports](local_llm_health_reports.md)** — Future integration of on-device LLMs (BioSignal 5.0).
   
 
 ### 🔌 Hardware & Embedded Systems
@@ -117,7 +125,10 @@ Here is a categorized guide to what you can find in this repository:
 - ⚡ **[Edge AI Power & Latency Budget](edge_ai_power_latency_budget.md)** — Quantitative analysis of power consumption and inference latency.
   - 🔧 **[Hardware Debugging Guide](hardware_debugging_Guide.md)** — Troubleshooting steps for the prototype.
 - 📊 **[Hardware Validation Metrics](hardware_validation_metrics.md)** — Testing standards and metrics.
-
+- 🏭 **[Manufacturing Overview](manufacturing_overview.md)** — High-level sourcing, production phases, and QC principles.
+- 🩹 **[Mechanical Design (Overview)](mechanical_design.md)** — Ergonomic and material design principles. *(یا اگر نام را به mechanical_overview.md تغییر دادید، همان را بگذارید)*
+- 🧲 **[Electrode Placement Overview](electrode_placement_overview.md)** — High-level approaches to improving signal reliability and placement.
+- 📋 **[Medical Data Standards (HL7/FHIR)](medical_data_standard.md)** — Integration with hospital information systems.
 
 
 ### 🏥 🩺  Medical & Clinical
@@ -147,7 +158,11 @@ Here is a categorized guide to what you can find in this repository:
 - 🦳 **[Haptic Sensing (Clinical Exp)](haptic_sensing_and_clinical_exp.md)** — Digitizing clinical expertise.
 - 👵 **[Healthy Ageing & Prevention](healthy_ageing_prevention.md)** — Preventive healthcare for the elderly.
 - 🌍 **[Inclusive Data Strategy](inclusive_data_strategy.md)** — Ensuring unbiased AI across demographics.
-
+- 🫀 **[LVAD Patient Monitoring](mcs_lvad_patient_monitoring.md)** — Adaptations for patients with mechanical circulatory support.
+- 🧪 **[Metabolic Wearables Integration](metabolic_wearables_integration.md)** — Future roadmap for biochemical sensing (glucose, lactate).
+- 🧬 **[Next-Gen Biosensors](next_gen_biosensors.md)** — Flexible electronics, energy harvesting, and biomarker detection.
+- 🩸 **[Optical Glucose Sensor Integration](optical_glucose_sensor_integration.md)** — NIR-based cardiometabolic monitoring roadmap.
+- 🧘 **[Optical Stress Monitoring (ODA)](optical_stress_monitoring.md)** — Electrode-free stress tracking and multimodal fusion.
 
 
 ### 📊 Business & Commercialization
