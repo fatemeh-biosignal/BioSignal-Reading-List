@@ -44,6 +44,17 @@ Here is a categorized guide to what you can find in this repository:
 - 📚 **[Literature Review](literature_review.md)** — Summary of existing research and the identified research gap.
 - ⚙️ **[Methodology](methodology.md)** — Step-by-step pipeline from data acquisition to classification.
 - 🌐 **[Master Tech Stack](master_tech_stack.md)** — Comprehensive overview of hardware, software, and tools.
+- 🚀 **[Pitch Summary](pitch_summary.md)** — Concise elevator pitch and key features.
+- 🗓️ **[Product Roadmap](product_roadmap.md)** — Planned releases from MVP (v1.0) to commercial product (v3.0).
+- 🧭 **[Product Evolution Overview](product_evolution_overview.md)** — High-level timeline (2026–2029+).
+- 📊 **[Project Execution Overview](project_execution_overview.md)** — High-level milestone and timeline overview.
+- 📈 **[Project KPIs](project_kpis.md)** — Technical and clinical performance indicators.
+- 🏁 **[Project Milestones](project_milestones.md)** — Key deliverables and research milestones.
+- 🧠 **[Project Mind Map](project_mindmap.md)** — Holistic Mermaid overview of the project.
+- 📅 **[Project Timeline (Gantt)](project_timeline.md)** — Planned schedule for development and validation.
+- 📄 **[Product Data Sheet](product_data_sheet.md)** — High-level technical specifications and intended use.
+- 🎤 **[Presentation Outline](presentation_outline.md)** — 10-minute presentation structure for Khwarizmi & ICEE.
+
 
 
 
@@ -92,7 +103,9 @@ Here is a categorized guide to what you can find in this repository:
 - 📈 **[MLOps & Model Monitoring Plan](mlops_monitoring_plan.md)** — Post-deployment monitoring for SaMD compliance.
 - 📱 **[Mobile App Integration (BLE)](mobile_app_integration.md)** — BLE communication protocol and app features.
 - 🎨 **[Mobile App UI/UX Design](mobile_app_ui_design.md)** — Patient and doctor dashboard interface specifications.
-  
+- 📝 **[Publication Guide (ICEE 2027)](publication_guide.md)** — Manuscript structure, IEEE formatting, and submission checklist.
+- 🐍 **[Python Roadmap](python_roadmap.md)** — Step-by-step learning path for biomedical signal processing.
+- 🛠️ **[User Application Overview](user_application_overview.md)** — High-level guide for patch application and daily use. *(نسخه امن و عمومی فایل SOP)*
 
   
 ### 🧠 AI & Machine Learning
@@ -163,6 +176,13 @@ Here is a categorized guide to what you can find in this repository:
 - 🧬 **[Next-Gen Biosensors](next_gen_biosensors.md)** — Flexible electronics, energy harvesting, and biomarker detection.
 - 🩸 **[Optical Glucose Sensor Integration](optical_glucose_sensor_integration.md)** — NIR-based cardiometabolic monitoring roadmap.
 - 🧘 **[Optical Stress Monitoring (ODA)](optical_stress_monitoring.md)** — Electrode-free stress tracking and multimodal fusion.
+- 🏃‍♂️ **[Patient Adherence & Gamification](patient_adherence_gamification.md)** — Strategy for engagement and reducing alarm fatigue.
+- 🗺️ **[Patient Journey](patient_journey.md)** — Mermaid map of the patient and doctor experience.
+- 📈 **[Post-Market Surveillance (PMS)](post_market_surveillance.md)** — ISO 13485 vigilance and CAPA plan.
+- 🧪 **[Real-World AI Robustness](real_world_ai_robustness.md)** — Longitudinal assessment and robustness in noisy environments.
+- 🩸 **[Continuous Protein Biomarker Monitoring](continuous_protein_biomarker_monitoring.md)** — Future vision for microneedle cTnI sensing.
+
+
 
 
 ### 📊 Business & Commercialization
@@ -191,6 +211,9 @@ Here is a categorized guide to what you can find in this repository:
 - 📄 **[License](LICENSE)** — MIT License terms.
 - ✍️ **[Authorship Guidelines](authorship_guidelines.md)** — ICMJE-based criteria for academic papers and patents.
 - 🌱 **[Environmental Impact & Sustainability Plan](environmental_impact_plan.md)** — Green MedTech strategy and e-waste reduction.
+  - 📋 **[QMS Plan (ISO 13485)](qms_plan.md)** — Quality management framework and design controls.
+- 📚 **[References](references.md)** — IEEE-formatted bibliography.
+
   
 
 ### 📝 General & Notes
