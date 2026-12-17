@@ -178,21 +178,14 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `packaging_design.md` to plan the physical product packaging and user experience.
 ### November 15, 2026
 - Created `value_proposition.md` to define the unique benefits for patients and hospitals.
-- Created `go_to_market_strategy.md` to outline the commercialization phases.
-- Created `revenue_model.md` to outline the financial strategy and projections.
-- Created `fundraising_strategy.md` to outline the investment phases and funding sources.
-- Created `risk_management_plan.md` to identify project risks and mitigation strategies.
 ### November 17, 2026
 - Created `khwarizmi_checklist.md` to ensure all project aspects are ready for submission.
 - Created `future_work.md` to outline the next steps for the project.
 - Created `publication_guide.md` to ensure compliance with IEEE standards for ICEE.
-- Created `cost_benefit_analysis.md` to prove the economic value of the project.
 - Created `ethical_framework.md` to outline the ethical principles for AI in medicine.
 ### Novembe 18, 2026
 - Created `journal_submission_guide.md` to plan future journal publications.
 - Created `emerging_tech_integration.md` to explore future tech integrations.
-- Created `team_structure.md` to define future roles and the organizational chart.
-- Created `project_execution_plan.md` to outline the actionable steps and budget.
 ### November 19, 2026
 - Created `authorship_guidelines.md` to define ethical authorship criteria for future publications.
 - Created `experimental_setup.md` to document the research environment and evaluation metrics.
