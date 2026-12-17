@@ -139,7 +139,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🔧 **[Hardware Debugging Guide](hardware_debugging_Guide.md)** — Troubleshooting steps for the prototype.
 - 📊 **[Hardware Validation Metrics](hardware_validation_metrics.md)** — Testing standards and metrics.
 - 🏭 **[Manufacturing Overview](manufacturing_overview.md)** — High-level sourcing, production phases, and QC principles.
-- 🩹 **[Mechanical Design (Overview)](mechanical_design.md)** — Ergonomic and material design principles. mechanical_overview.md
+- 🩹 **[Mechanical Design (Overview)](mechanical_overview.md)** — Ergonomic and material design principles. 
 - 🧲 **[Electrode Placement Overview](electrode_placement_overview.md)** — High-level approaches to improving signal reliability and placement.
 - 📋 **[Medical Data Standards (HL7/FHIR)](medical_data_standard.md)** — Integration with hospital information systems.
 
