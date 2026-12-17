@@ -182,7 +182,10 @@ Here is a categorized guide to what you can find in this repository:
 - 🧪 **[Real-World AI Robustness](real_world_ai_robustness.md)** — Longitudinal assessment and robustness in noisy environments.
 - 🩸 **[Continuous Protein Biomarker Monitoring](continuous_protein_biomarker_monitoring.md)** — Future vision for microneedle cTnI sensing.
 
-
+### 🔮 Future Trends & Multimodal Sensing
+- 🩸 **[Bioimpedance & ECG Synergy](bioimpedance_ecg_synergy.md)** — Future direction for multimodal electro-hemodynamic sensing (ECG + IPG).
+- 🖐️ **[EMG & AR Assistive HMI](emg_ar_assistive_hmi.md)** — Gesture-based SOS and visual accessibility alerts.
+- 📈 **[Digital Biomarkers at Scale](digital_biomarkers_at_scale.md)** — Detection, Validation, and Intervention framework.
 
 
 ### 📊 Business & Commercialization
