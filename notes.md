@@ -194,12 +194,10 @@ Short notes and observations from my daily reading on biomedical signal processi
 ### November 20, 2026
 - Created `full_paper_manuscript.md` to assemble all sections of the paper.
 - Created `demo_script.md` to plan the visual presentation of the project.
-- Created `clinical_trial_protocol.md` to outline the human validation study.
 - Created `swot_analysis.md` to evaluate the project's strategic position.
 - Created `technology_readiness_level.md` to assess the project's maturity using the TRL scale.
 - Created `fact_sheet.md` to provide a quick, one-page summary of the project.
 ### November 21, 2026
-- Created `user_personas.md` to define the target users (patients, doctors, and families).
 - Created `tinyml_optimization.md` to document quantization and fixed-point arithmetic for the STM32.
 ### November 22, 2026
 - Updated `README.fa.md` to match the new categorized structure of the English README.
@@ -217,9 +215,7 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `project_mindmap.md` using Mermaid to visualize the entire ecosystem of the project.
 - Created `hardware_debugging_guide.md` to document solutions for common hardware issues.
 - Created `cardiovascular_tech_landscape.md` to map out monitoring, VAD, and artificial heart technologies.
-- Created `patient_onboarding_sop.md` to standardize the patient enrollment process for clinical trials.
 - Created `usability_engineering_plan.md` to ensure the device is safe for elderly patients.
-- Created `informed_consent_template.md` to ensure ethical patient enrollment.
 ### November 25, 2026
 - Created `post_market_surveillance.md` to outline the vigilance and CAPA process for the commercial phase.
 - Created `training_support_plan.md` to outline the onboarding and support strategy for hospitals.
@@ -230,7 +226,6 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `api_specification.md` to define the backend API architecture and endpoints.
 - Created `wearable_tech_comparison.md` to compare BioSignal with emerging wearables like smart rings.
 - Created `sleep_and_ppg_integration.md` to outline future expansions into sleep and stress monitoring.
-- Created `mechanical_design.md` to define the physical casing, materials, and IP67 waterproofing.
 - Created `multimodal_sensing_strategy.md` to outline the integration of PPG and accelerometer data for advanced screening.
 - Created `bci_neuroethics_roadmap.md` to outline future EEG integration and ethical boundaries.
 ### November 27, 2026
