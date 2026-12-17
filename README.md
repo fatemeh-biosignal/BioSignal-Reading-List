@@ -105,7 +105,7 @@ Here is a categorized guide to what you can find in this repository:
 - 🎨 **[Mobile App UI/UX Design](mobile_app_ui_design.md)** — Patient and doctor dashboard interface specifications.
 - 📝 **[Publication Guide (ICEE 2027)](publication_guide.md)** — Manuscript structure, IEEE formatting, and submission checklist.
 - 🐍 **[Python Roadmap](python_roadmap.md)** — Step-by-step learning path for biomedical signal processing.
-- 🛠️ **[User Application Overview](user_application_overview.md)** — High-level guide for patch application and daily use. *(نسخه امن و عمومی فایل SOP)*
+- 🛠️ **[User Application Overview](user_application_overview.md)** — High-level guide for patch application and daily use.
 
   
 ### 🧠 AI & Machine Learning
