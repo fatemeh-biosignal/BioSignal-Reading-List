@@ -77,11 +77,9 @@ Short notes and observations from my daily reading on biomedical signal processi
 - This document will be the first thing judges read for the Khwarizmi Award.
 ### October 31, 2026
 - Added `ai_competitions.md` to track future AI competitions and medical datasets.
-- This will help me plan my future research and portfolio after the entrance exam.
 ### November 1, 2026
 - Created `future_roadmap.md` outlining the path from software simulation to hardware prototyping and commercialization.
 - This document is crucial for the Khwarizmi Award, showing the practical and commercial potential of the project.
-- Created `paper_abstract.md` as a draft for the ICEE 2027 paper.
 - The abstract summarizes the entire project (CS, TinyML, OMP) in a professional academic format.
 ### November 2, 2026
 - Created `control_system.md` to define the state machine and power management strategy for the wearable device.
@@ -103,7 +101,6 @@ Short notes and observations from my daily reading on biomedical signal processi
 - This ensures the reliability of the code and follows professional software engineering practices.
 - Created `mobile_app_integration.md` to design the BLE communication between the wearable device and the smartphone app.
 - Emphasized data encryption (AES-128) and patient privacy.
-- Created `paper_draft.md` to outline the full structure of the ICEE 2027 paper.
 - This will serve as the main skeleton for writing the final manuscript.
 ### November 3, 2026
 - Created `market_analysis.md` to define the target audience and value proposition of the device.
@@ -120,7 +117,6 @@ Short notes and observations from my daily reading on biomedical signal processi
 ### November 4, 2026
 - Created `problem_statement.md` with global statistics (WHO) to highlight the importance of the project.
 - This document clearly defines the problem and our proposed low-power solution.
-- Created `business_model.md` to outline the commercial viability of the device.
 - Created `clinical_roadmap.md` to outline the validation steps.
 - Created `advanced_filtering.py` using Butterworth bandpass filter for noise reduction.
 - Created `advanced_filtering.py` to implement a Butterworth bandpass filter for real-world ECG noise.
@@ -142,7 +138,6 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `hardware_wiring.md` to visualize the connections between the ECG sensor, MCU, and BLE module.
 - Created `hardware_pinout.md` to define the electrical connections for the prototype.
 - Created `pcb_design_plan.md` based on my past experience with Altium Designer.
-- Created `bom_estimate.md` to estimate the manufacturing cost for the MVP prototype.
 - Created `medical_data_standard.md` to ensure compliance with HL7 FHIR standards for hospital integration.
 ### November 8, 2026
 - Created `SECURITY.md` to define the data encryption (AES-128) and privacy policies.
@@ -157,7 +152,7 @@ Short notes and observations from my daily reading on biomedical signal processi
 ### November 10, 2026
 - Created `risk_analysis.md` to document FMEA and patient safety strategies.
 - Updated `glossary.md` with comprehensive technical and medical terms for better project documentation.
-- Created `business_model_canvas.md` using Mermaid to visualize the startup model.
+
 ### November 11, 2026
 - Created `methodology.md` to document the complete data processing pipeline for the ICEE paper.
 - Created `references.md` with IEEE formatted citations for the ICEE paper.
@@ -167,7 +162,6 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `competitive_analysis.md` to compare the device with Holter monitors and smartwatches.
 - Created `regulatory_pathway.md` to outline the FDA/CE/IRC approval process.
 - Created `innovation_statement.md` to highlight the unique technical and clinical novelties.
-- Created `intellectual_property.md` to define the patent and open-source strategy.
 - Created `scalability_plan.md` to outline strategies for scaling to mass production.
 ### November 13, 2026
 - Created `CONTRIBUTORS.md` to establish coding standards and Git workflow.
@@ -179,7 +173,6 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `system_architecture.md` to provide a unified view of the hardware, software, and AI layers.
 - Created `hardware_security.md` to document Secure Boot and hardware encryption.
 - Created `scientific_poster.md` to plan the visual presentation for ICEE.
-- Created `circuit_schematic.md` to visualize the electrical circuit and decoupling capacitors.
 - Created `board_test_plan.md` to document hardware testing procedures.
 - Created `reliability_maintenance.md` to address hardware longevity and end-user maintenance.
 - Created `packaging_design.md` to plan the physical product packaging and user experience.
@@ -195,22 +188,17 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Created `publication_guide.md` to ensure compliance with IEEE standards for ICEE.
 - Created `cost_benefit_analysis.md` to prove the economic value of the project.
 - Created `ethical_framework.md` to outline the ethical principles for AI in medicine.
-### November 18, 2026
+### Novembe 18, 2026
 - Created `journal_submission_guide.md` to plan future journal publications.
-- Created `patent_strategy.md` to define the steps for filing a patent for the CS-TinyML pipeline.
 - Created `emerging_tech_integration.md` to explore future tech integrations.
 - Created `team_structure.md` to define future roles and the organizational chart.
 - Created `project_execution_plan.md` to outline the actionable steps and budget.
 ### November 19, 2026
 - Created `authorship_guidelines.md` to define ethical authorship criteria for future publications.
 - Created `experimental_setup.md` to document the research environment and evaluation metrics.
-- Created `results_and_discussion.md` as a structured draft for the ICEE paper.
-- Created `paper_introduction_draft.md` to finalize the paper's introduction and contributions.
 - Created `paper_related_work.md` to draft the literature review section for ICEE.
-- Created `paper_methodology_draft.md` to finalize the methodology section of the paper.
 - Created `user_feedback_plan.md` to outline the strategy for user testing and Agile iteration.
 ### November 20, 2026
-- Created `paper_conclusion_draft.md` to complete all 5 sections of the ICEE paper.
 - Created `full_paper_manuscript.md` to assemble all sections of the paper.
 - Created `demo_script.md` to plan the visual presentation of the project.
 - Created `clinical_trial_protocol.md` to outline the human validation study.
@@ -220,7 +208,6 @@ Short notes and observations from my daily reading on biomedical signal processi
 ### November 21, 2026
 - Created `user_personas.md` to define the target users (patients, doctors, and families).
 - Created `tinyml_optimization.md` to document quantization and fixed-point arithmetic for the STM32.
-- Created `reviewer_rebuttal_plan.md` to anticipate and answer future peer-review questions.
 ### November 22, 2026
 - Updated `README.fa.md` to match the new categorized structure of the English README.
 - Created `next_gen_biosensors.md` to outline future expansions (flexible electronics, energy harvesting, and biomarker detection).
