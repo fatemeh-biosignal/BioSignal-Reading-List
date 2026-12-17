@@ -136,7 +136,7 @@ Here is a categorized guide to what you can find in this repository:
 - 📋 **[Hardware Components (MVP)](bom_estimate.md)** — List of standard components used in the prototype.
 - ⚡ **[Hardware Block Diagram](circuit_schematic.md)** — High-level schematic of electronic connections.
 - ⚡ **[Edge AI Power & Latency Budget](edge_ai_power_latency_budget.md)** — Quantitative analysis of power consumption and inference latency.
-  - 🔧 **[Hardware Debugging Guide](hardware_debugging_Guide.md)** — Troubleshooting steps for the prototype.
+- 🔧 **[Hardware Debugging Guide](hardware_debugging_Guide.md)** — Troubleshooting steps for the prototype.
 - 📊 **[Hardware Validation Metrics](hardware_validation_metrics.md)** — Testing standards and metrics.
 - 🏭 **[Manufacturing Overview](manufacturing_overview.md)** — High-level sourcing, production phases, and QC principles.
 - 🩹 **[Mechanical Design (Overview)](mechanical_design.md)** — Ergonomic and material design principles. *(یا اگر نام را به mechanical_overview.md تغییر دادید، همان را بگذارید)*
