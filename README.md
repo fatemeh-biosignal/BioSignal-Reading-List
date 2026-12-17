@@ -211,7 +211,7 @@ Here is a categorized guide to what you can find in this repository:
 - 📄 **[License](LICENSE)** — MIT License terms.
 - ✍️ **[Authorship Guidelines](authorship_guidelines.md)** — ICMJE-based criteria for academic papers and patents.
 - 🌱 **[Environmental Impact & Sustainability Plan](environmental_impact_plan.md)** — Green MedTech strategy and e-waste reduction.
-  - 📋 **[QMS Plan (ISO 13485)](qms_plan.md)** — Quality management framework and design controls.
+- 📋 **[QMS Plan (ISO 13485)](qms_plan.md)** — Quality management framework and design controls.
 - 📚 **[References](references.md)** — IEEE-formatted bibliography.
 
   
