@@ -4,6 +4,8 @@
 ![Status](https://img.shields.io/badge/Status-Active-green)
 ![Target](https://img.shields.io/badge/Target-ICEE%202027-purple)
 
+**English** | [فارسی](README.fa.md)
+
 # BioSignal Reading List
 
 Welcome to my research repository! I am an Electrical Engineer exploring the intersection of electronics and biomedical signal processing.
