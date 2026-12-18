@@ -1,3 +1,9 @@
+![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python&logoColor=white)
+![Focus](https://img.shields.io/badge/Focus-Biomedical%20Signal%20Processing-red)
+![Goal](https://img.shields.io/badge/Goal-Khwarizmi%20Award%202027-brightgreen)
+![Status](https://img.shields.io/badge/Status-Active-green)
+![Target](https://img.shields.io/badge/Target-ICEE%202027-purple)
+
 # BioSignal Reading List
 
 Welcome to my research repository! I am an Electrical Engineer exploring the intersection of electronics and biomedical signal processing.
