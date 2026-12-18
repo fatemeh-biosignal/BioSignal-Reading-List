@@ -234,3 +234,4 @@ Short notes and observations from my daily reading on biomedical signal processi
 ### December 18, 2026
 - Explored real-world multimodal research directions (brain–body coupling and high-frequency remote monitoring).
 - Added public documentation for brain–body multimodal research platform concepts.
+- Explored epidermal nanomesh interfaces and optical PPG anatomy/contact-quality considerations for future multimodal sensing.
