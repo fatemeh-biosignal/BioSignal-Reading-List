@@ -230,3 +230,7 @@ Short notes and observations from my daily reading on biomedical signal processi
 ### December 17, 2026
 - Explored future multimodal directions inspired by recent Nature Portfolio research on PPG + IPG and PMWC 2027 discussions on digital biomarkers at scale.
 - Added high-level public documentation for bioimpedance-ECG synergy, assistive sEMG/AR HMI concepts, and the Detection–Validation–Intervention framework.
+
+### December 18, 2026
+- Explored real-world multimodal research directions (brain–body coupling and high-frequency remote monitoring).
+- Added public documentation for brain–body multimodal research platform concepts.
