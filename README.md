@@ -187,7 +187,8 @@ Here is a categorized guide to what you can find in this repository:
 - 🖐️ **[EMG & AR Assistive HMI](emg_ar_assistive_hmi.md)** — Gesture-based SOS and visual accessibility alerts.
 - 📈 **[Digital Biomarkers at Scale](digital_biomarkers_at_scale.md)** — Detection, Validation, and Intervention framework.
 - 🧠 **[Brain–Body Multimodal Research](brain_body_multimodal_research.md)** — Future platform direction for brain–body coupling and high-frequency multimodal studies.
-
+- 🧫 **[Epidermal Nanomesh Integration](epidermal_nanomesh_integration.md)** — Next-generation breathable, ultra-conformal skin interface.
+- 💡 **[PPG Anatomy, Wavelength & Contact Quality](ppg_anatomy_signal_quality.md)** — Optical signal origin, site anatomy, and contact stability.
   
 
 ### 📊 Business & Commercialization
