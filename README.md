@@ -186,7 +186,9 @@ Here is a categorized guide to what you can find in this repository:
 - 🩸 **[Bioimpedance & ECG Synergy](bioimpedance_ecg_synergy.md)** — Future direction for multimodal electro-hemodynamic sensing (ECG + IPG).
 - 🖐️ **[EMG & AR Assistive HMI](emg_ar_assistive_hmi.md)** — Gesture-based SOS and visual accessibility alerts.
 - 📈 **[Digital Biomarkers at Scale](digital_biomarkers_at_scale.md)** — Detection, Validation, and Intervention framework.
+- 🧠 **[Brain–Body Multimodal Research](brain_body_multimodal_research.md)** — Future platform direction for brain–body coupling and high-frequency multimodal studies.
 
+  
 
 ### 📊 Business & Commercialization
 - 📊 **[Market Analysis](market_analysis.md)** — Target market and value proposition.
