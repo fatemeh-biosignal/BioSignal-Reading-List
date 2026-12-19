@@ -235,3 +235,7 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Explored real-world multimodal research directions (brain–body coupling and high-frequency remote monitoring).
 - Added public documentation for brain–body multimodal research platform concepts.
 - Explored epidermal nanomesh interfaces and optical PPG anatomy/contact-quality considerations for future multimodal sensing.
+
+### December 19, 2026
+- Reviewed recent findings on connected multimodal sensor ecosystems (PCG/auscultation), AI-based ECG screening for cardiometabolic risk, real-world stress detection benchmarks, and representation-level evaluation of EEG models.
+- Added high-level public documentation on multimodal ecosystem integration, responsible predictive screening, and real-world deployment evaluation.
