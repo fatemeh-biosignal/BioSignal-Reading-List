@@ -197,7 +197,10 @@ Here is a categorized guide to what you can find in this repository:
 - 🧠 **[Brain–Body Multimodal Research](brain_body_multimodal_research.md)** — Future platform direction for brain–body coupling and high-frequency multimodal studies.
 - 🧫 **[Epidermal Nanomesh Integration](epidermal_nanomesh_integration.md)** — Next-generation breathable, ultra-conformal skin interface.
 - 💡 **[PPG Anatomy, Wavelength & Contact Quality](ppg_anatomy_signal_quality.md)** — Optical signal origin, site anatomy, and contact stability.
-  
+- 🌐 **[Connected Sensor Ecosystems & PCG](connected_sensor_ecosystem_pcg.md)** — Multimodal ecosystem and digital auscultation integration.
+- ❤️‍🩹 **[Future Health Anxiety & ECG Screening](future_health_anxiety_ecg_screening.md)** — Responsible predictive screening and mitigating anxiety.
+- 📊 **[Real-World Stress Detection Benchmarks](real_world_stress_detection_benchmarks.md)** — Generalizability, quantization, and deployment lessons.
+
 
 ### 📊 Business & Commercialization
 - 📊 **[Market Analysis](market_analysis.md)** — Target market and value proposition.
