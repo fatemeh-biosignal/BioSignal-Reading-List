@@ -200,6 +200,9 @@ Here is a categorized guide to what you can find in this repository:
 - 🌐 **[Connected Sensor Ecosystems & PCG](connected_sensor_ecosystem_pcg.md)** — Multimodal ecosystem and digital auscultation integration.
 - ❤️‍🩹 **[Future Health Anxiety & ECG Screening](future_health_anxiety_ecg_screening.md)** — Responsible predictive screening and mitigating anxiety.
 - 📊 **[Real-World Stress Detection Benchmarks](real_world_stress_detection_benchmarks.md)** — Generalizability, quantization, and deployment lessons.
+- ⚡ **[Neuromorphic SNN & FPGA Roadmap](neuromorphic_snn_fpga_roadmap.md)** — Event-driven, spiking edge AI for ultra-low-power ECG.
+- 🧩 **[Reconfigurable Multimodal SoC](reconfigurable_multimodal_soc_bioelectronics.md)** — Low-power integrated bioelectronic monitoring architecture.
+- 😴 **[Passive Medication Adherence & Breathing](passive_medication_adherence_breathing.md)** — Nocturnal breathing/sleep physiology for adherence context.
 
 
 ### 📊 Business & Commercialization
