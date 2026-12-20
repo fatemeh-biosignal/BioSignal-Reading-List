@@ -239,3 +239,7 @@ Short notes and observations from my daily reading on biomedical signal processi
 ### December 19, 2026
 - Reviewed recent findings on connected multimodal sensor ecosystems (PCG/auscultation), AI-based ECG screening for cardiometabolic risk, real-world stress detection benchmarks, and representation-level evaluation of EEG models.
 - Added high-level public documentation on multimodal ecosystem integration, responsible predictive screening, and real-world deployment evaluation.
+
+### December 20, 2026
+- Reviewed recent advances in neuromorphic spiking ECG analysis, reconfigurable multimodal bioelectronic SoCs, and passive nocturnal breathing analysis for medication adherence context.
+- Added public high-level documentation on event-driven edge AI, multimodal SoC directions, and passive sleep/breathing context.
