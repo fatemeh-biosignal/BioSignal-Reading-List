@@ -197,6 +197,10 @@
 - 🌐 **[اکوسیستم سنسورهای متصل و PCG](connected_sensor_ecosystem_pcg.md)** — یکپارچه‌سازی چندوجهی و سمع دیجیتال.
 - ❤️‍🩹 **[اضطراب سلامت آینده و غربالگری ECG](future_health_anxiety_ecg_screening.md)** — غربالگری پیش‌بینانه مسئولانه و کنترل اضطراب.
 - 📊 **[بنچمارک‌های تشخیص استرس در دنیای واقعی](real_world_stress_detection_benchmarks.md)** — تعمیم‌پذیری، کوانتیزاسیون و استقرار.
+- ⚡ **[نقشه راه Neuromorphic/SNN و FPGA](neuromorphic_snn_fpga_roadmap.md)** — هوش مصنوعی رویدادمحور و فوق‌کم‌مصرف برای ECG.
+- 🧩 **[SoC چندوجهی قابل بازپیکربندی](reconfigurable_multimodal_soc_bioelectronics.md)** — معماری یکپارچه پایش بیوالکترونیک کم‌مصرف.
+- 😴 **[پایش غیرفعال پایبندی دارویی از تنفس](passive_medication_adherence_breathing.md)** — سیگنال‌های تنفسی/خواب برای زمینه پایبندی درمان.
+
   
 ### 📊 کسب‌وکار و تجاری‌سازی (سطح بالا)
 - 📊 **[تحلیل بازار](market_Analysis.md)** — بازار هدف و ارزش پیشنهادی.
