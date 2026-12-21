@@ -243,3 +243,7 @@ Short notes and observations from my daily reading on biomedical signal processi
 ### December 20, 2026
 - Reviewed recent advances in neuromorphic spiking ECG analysis, reconfigurable multimodal bioelectronic SoCs, and passive nocturnal breathing analysis for medication adherence context.
 - Added public high-level documentation on event-driven edge AI, multimodal SoC directions, and passive sleep/breathing context.
+
+### December 21, 2026
+- Explored smart textile garments (adhesive-free ECG, respiration, temperature, and motion sensing) and their integration with BioSignal's modular CS-TinyML architecture.
+- Added public high-level documentation on smart textile garment monitoring.
