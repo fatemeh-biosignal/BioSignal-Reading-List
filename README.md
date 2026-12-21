@@ -203,7 +203,7 @@ Here is a categorized guide to what you can find in this repository:
 - ⚡ **[Neuromorphic SNN & FPGA Roadmap](neuromorphic_snn_fpga_roadmap.md)** — Event-driven, spiking edge AI for ultra-low-power ECG.
 - 🧩 **[Reconfigurable Multimodal SoC](reconfigurable_multimodal_soc_bioelectronics.md)** — Low-power integrated bioelectronic monitoring architecture.
 - 😴 **[Passive Medication Adherence & Breathing](passive_medication_adherence_breathing.md)** — Nocturnal breathing/sleep physiology for adherence context.
-
+- 👕 **[Smart Textile Garment Monitoring](smart_textile_garment_monitoring.md)** — Adhesive-free multimodal monitoring using conductive textile electrodes.
 
 ### 📊 Business & Commercialization
 - 📊 **[Market Analysis](market_analysis.md)** — Target market and value proposition.
