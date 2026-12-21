@@ -200,7 +200,7 @@
 - ⚡ **[نقشه راه Neuromorphic/SNN و FPGA](neuromorphic_snn_fpga_roadmap.md)** — هوش مصنوعی رویدادمحور و فوق‌کم‌مصرف برای ECG.
 - 🧩 **[SoC چندوجهی قابل بازپیکربندی](reconfigurable_multimodal_soc_bioelectronics.md)** — معماری یکپارچه پایش بیوالکترونیک کم‌مصرف.
 - 😴 **[پایش غیرفعال پایبندی دارویی از تنفس](passive_medication_adherence_breathing.md)** — سیگنال‌های تنفسی/خواب برای زمینه پایبندی درمان.
-
+- 👕 **[پایش با لباس هوشمند](smart_textile_garment_monitoring.md)** — پایش چندوجهی بدون چسب با الکترودهای پارچه‌ای رسانا.
   
 ### 📊 کسب‌وکار و تجاری‌سازی (سطح بالا)
 - 📊 **[تحلیل بازار](market_Analysis.md)** — بازار هدف و ارزش پیشنهادی.
