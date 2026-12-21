@@ -10,6 +10,8 @@ While many projects focus on either **hardware** (designing a better ADC) or **s
 - **End-to-End Simulation:** We have built a complete simulation pipeline in Python that covers signal generation, noise filtering, CS compression, OMP reconstruction, and Random Forest classification.
 - **Hardware-Aware AI:** The TinyML model is designed with hardware constraints in mind (low memory footprint, suitable for STM32 microcontrollers).
 - **Real-Time Edge Processing:** By avoiding the cloud, we eliminate latency and protect patient data.
+- **Form-Factor Modularity:** A hardware-agnostic CS-TinyML core designed to operate across both adhesive chest patches and future smart-textile garment interfaces.
+
 
 ## 3. Clinical & Societal Impact
 - **Bridging the Gap:** The project bridges the gap between bulky, expensive Holter monitors and consumer smartwatches. It provides medical-grade accuracy in a low-cost wearable patch.
