@@ -247,3 +247,7 @@ Short notes and observations from my daily reading on biomedical signal processi
 ### December 21, 2026
 - Explored smart textile garments (adhesive-free ECG, respiration, temperature, and motion sensing) and their integration with BioSignal's modular CS-TinyML architecture.
 - Added public high-level documentation on smart textile garment monitoring.
+چ
+### December 23, 2026
+- Explored multimodal sleep staging, brain–body–behavior cross-frequency coupling, and adjacent neuromodulation modalities (TENS vs. tVNS) for future BioSignal directions.
+- Added public high-level documentation on multimodal rhythm analysis and neuromodulation differentiation.
