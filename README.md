@@ -204,6 +204,9 @@ Here is a categorized guide to what you can find in this repository:
 - 🧩 **[Reconfigurable Multimodal SoC](reconfigurable_multimodal_soc_bioelectronics.md)** — Low-power integrated bioelectronic monitoring architecture.
 - 😴 **[Passive Medication Adherence & Breathing](passive_medication_adherence_breathing.md)** — Nocturnal breathing/sleep physiology for adherence context.
 - 👕 **[Smart Textile Garment Monitoring](smart_textile_garment_monitoring.md)** — Adhesive-free multimodal monitoring using conductive textile electrodes.
+- 🌙 **[Sleep, Brain–Body & Multimodal Rhythms](multimodal_rhythms_sleep_brain_body.md)** — Cross-frequency coupling across sleep, brain, cardiac, and behavioral signals.
+- ⚡ **[Adjacent Neuromodulation (TENS)](adjacent_neuromodulation_tens_overview.md)** — Differentiation of TENS, NMES, and tVNS modalities for future bioelectronics.
+
 
 ### 📊 Business & Commercialization
 - 📊 **[Market Analysis](market_analysis.md)** — Target market and value proposition.
