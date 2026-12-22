@@ -201,7 +201,9 @@
 - 🧩 **[SoC چندوجهی قابل بازپیکربندی](reconfigurable_multimodal_soc_bioelectronics.md)** — معماری یکپارچه پایش بیوالکترونیک کم‌مصرف.
 - 😴 **[پایش غیرفعال پایبندی دارویی از تنفس](passive_medication_adherence_breathing.md)** — سیگنال‌های تنفسی/خواب برای زمینه پایبندی درمان.
 - 👕 **[پایش با لباس هوشمند](smart_textile_garment_monitoring.md)** — پایش چندوجهی بدون چسب با الکترودهای پارچه‌ای رسانا.
-  
+  - 🌙 **[خواب، مغز-بدن و ریتم‌های چندوجهی](multimodal_rhythms_sleep_brain_body.md)** — کوپلینگ متقاطع-فرکانسی خواب، مغز، قلب و رفتار.
+- ⚡ **[تحریک عصبی مجاور (TENS)](adjacent_neuromodulation_tens_overview.md)** — تفکیک روش‌های TENS، NMES و tVNS برای بیوالکترونیک آینده.
+
 ### 📊 کسب‌وکار و تجاری‌سازی (سطح بالا)
 - 📊 **[تحلیل بازار](market_Analysis.md)** — بازار هدف و ارزش پیشنهادی.
 - ⚖️ **[تحلیل رقابتی](competitive_Analysis.md)** — مقایسه با هولتر و ساعت هوشمند.
