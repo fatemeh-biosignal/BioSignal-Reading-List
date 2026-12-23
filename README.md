@@ -206,6 +206,9 @@ Here is a categorized guide to what you can find in this repository:
 - 👕 **[Smart Textile Garment Monitoring](smart_textile_garment_monitoring.md)** — Adhesive-free multimodal monitoring using conductive textile electrodes.
 - 🌙 **[Sleep, Brain–Body & Multimodal Rhythms](multimodal_rhythms_sleep_brain_body.md)** — Cross-frequency coupling across sleep, brain, cardiac, and behavioral signals.
 - ⚡ **[Adjacent Neuromodulation (TENS)](adjacent_neuromodulation_tens_overview.md)** — Differentiation of TENS, NMES, and tVNS modalities for future bioelectronics.
+- ⚡ **[Electrotactile Feedback & Haptic HMI](electrotactile_feedback_hmi.md)** — Discreet tactile human-machine communication for cardiac alerts.
+- 🧪 **[Biofluid Biomarker Validation Lessons](biofluid_biomarker_validation_lessons.md)** — Analytical and clinical validation principles beyond blood correlation.
+- 🎛️ **[Integrated IMU + vAFE EMG Sensing](integrated_imu_vafe_emg_sensing.md)** — Dry-electrode EMG and motion context with adaptive artifact suppression.
 
 
 ### 📊 Business & Commercialization
