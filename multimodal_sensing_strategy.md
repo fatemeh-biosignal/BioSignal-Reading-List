@@ -19,3 +19,6 @@ By fusing data from ECG, PPG, and ACC, the TinyML model becomes much smarter:
 
 ## 4. Hardware Evolution
 The future BioSignal 2.0 patch will feature an integrated AFE (Analog Front-End) that supports both ECG and PPG, along with a 3-axis accelerometer, all managed by the STM32 microcontroller.
+
+## 5. Motion-Aware Adaptive Artifact Suppression
+Beyond basic activity context, co-located inertial sensing can serve as an active reference for adaptive filtering (e.g., normalized least-mean-squares) to suppress motion-induced artifacts in dry-electrode biopotential and optical channels. Future integrated IMU + analog front-end architectures—combined with compact on-device time–frequency feature extraction—can improve signal reliability in smart-textile and adhesive-free form factors while distinguishing physical exertion from true cardiac anomalies.
