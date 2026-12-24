@@ -209,6 +209,9 @@ Here is a categorized guide to what you can find in this repository:
 - ⚡ **[Electrotactile Feedback & Haptic HMI](electrotactile_feedback_hmi.md)** — Discreet tactile human-machine communication for cardiac alerts.
 - 🧪 **[Biofluid Biomarker Validation Lessons](biofluid_biomarker_validation_lessons.md)** — Analytical and clinical validation principles beyond blood correlation.
 - 🎛️ **[Integrated IMU + vAFE EMG Sensing](integrated_imu_vafe_emg_sensing.md)** — Dry-electrode EMG and motion context with adaptive artifact suppression.
+- 🧠 **[Neural Network Backprop & TinyML Roadmap](neural_network_backprop_tinyml_roadmap.md)** — MLP/backprop fundamentals and roadmap from Random Forest to lightweight neural ECG models.
+- 🧘 **[Motor Imagery & Neurorehab HMI](motor_imagery_neurorehab_hmi.md)** — Brain–muscle coupling and assistive neurorehabilitation directions.
+
 
 
 ### 📊 Business & Commercialization
