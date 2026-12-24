@@ -211,7 +211,9 @@
 - ⚡ **[بازخورد الکترولمسی و HMI لمسی](electrotactile_feedback_hmi.md)** — ارتباط لمسی گسسته برای هشدارهای قلبی.
 - 🧪 **[درس‌آموخته‌های اعتبارسنجی بیومارکرهای بیوفلوید](biofluid_biomarker_validation_lessons.md)** — اصول اعتبارسنجی تحلیلی و بالینی فراتر از همبستگی با خون.
 - 🎛️ **[سنسینگ EMG با IMU + vAFE یکپارچه](integrated_imu_vafe_emg_sensing.md)** — ثبت EMG با الکترود خشک و زمینه حرکتی همراه با حذف تطبیقی نویز.
-
+- 🧠 **[نقشه راه شبکه عصبی و TinyML](neural_network_backprop_tinyml_roadmap.md)** — مبانی MLP/Backprop و مسیر حرکت از Random Forest به مدل‌های عصبی سبک ECG.
+- 🧘 **[تصور حرکتی و HMI توان‌بخشی](motor_imagery_neurorehab_hmi.md)** — کوپلینگ مغز-عضله و کاربردهای توان‌بخشی کمکی.
+  
 
 ### 📊 کسب‌وکار و تجاری‌سازی (سطح بالا)
 - 📊 **[تحلیل بازار](market_Analysis.md)** — بازار هدف و ارزش پیشنهادی.
