@@ -255,3 +255,8 @@ Short notes and observations from my daily reading on biomedical signal processi
 ### December 23, 2026
 - Explored electrotactile feedback (etacons), biofluid biomarker validation principles, and integrated IMU + vAFE dry-electrode EMG sensing with adaptive motion-artifact suppression.
 - Updated multimodal sensing strategy with motion-aware adaptive artifact cancellation concepts.
+
+### December 24, 2026
+- Reviewed neural network backpropagation fundamentals (MLP, sigmoid, XOR/majority) and translated them into BioSignal's roadmap for lightweight quantized neural ECG models.
+- Explored motor imagery and brain–muscle coupling for future neurorehabilitation HMI, and localized electric-field bioelectronic horizons.
+- Added public documentation for neural TinyML roadmap and assistive neurorehabilitation directions.
