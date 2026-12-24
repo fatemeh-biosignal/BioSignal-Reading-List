@@ -21,3 +21,6 @@ Inspired by recent innovations in bioelectronics (e.g., the "Detangle" electric 
 
 ## 5. Conclusion
 The integration of bioelectronic therapeutics represents the ultimate frontier of wearable MedTech. BioSignal's existing architecture provides the perfect foundation to explore this closed-loop paradigm in the future.
+
+## 6. Future Horizon: Localized Electric Fields & Injectable Bioelectronic Devices
+Recent preclinical research on injectable nanoantennas generating localized electric fields (e.g., for drug-resistant glioblastoma models) highlights a broader trend in bioelectronic medicine: targeted, minimally invasive electrical modulation of specific tissues. While such oncological applications remain outside BioSignal's current cardiac-monitoring scope, the underlying concept—localized, controllable electric fields and biocompatible nano/micro-devices—informs future exploration of precision bioelectronic interfaces (e.g., targeted neuromodulation, localized sensing, and smart responsive implants) under strict safety and regulatory frameworks.
