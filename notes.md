@@ -260,3 +260,7 @@ Short notes and observations from my daily reading on biomedical signal processi
 - Reviewed neural network backpropagation fundamentals (MLP, sigmoid, XOR/majority) and translated them into BioSignal's roadmap for lightweight quantized neural ECG models.
 - Explored motor imagery and brain–muscle coupling for future neurorehabilitation HMI, and localized electric-field bioelectronic horizons.
 - Added public documentation for neural TinyML roadmap and assistive neurorehabilitation directions.
+
+### December 25, 2026
+- Explored multichannel EEG–tES platforms with impedance-gated stimulation/recording, clinical triage workflows to reduce hospital burden, multi-session EMG/IMU movement variability in neurorehabilitation, and pressure-sensing smart bandages for offloading adherence.
+- Added public high-level documentation on closed-loop neurotechnology, eHealth triage, longitudinal movement biomarkers, and contact-quality/adherence gating.
