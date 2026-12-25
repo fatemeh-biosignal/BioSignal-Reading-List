@@ -211,7 +211,10 @@ Here is a categorized guide to what you can find in this repository:
 - 🎛️ **[Integrated IMU + vAFE EMG Sensing](integrated_imu_vafe_emg_sensing.md)** — Dry-electrode EMG and motion context with adaptive artifact suppression.
 - 🧠 **[Neural Network Backprop & TinyML Roadmap](neural_network_backprop_tinyml_roadmap.md)** — MLP/backprop fundamentals and roadmap from Random Forest to lightweight neural ECG models.
 - 🧘 **[Motor Imagery & Neurorehab HMI](motor_imagery_neurorehab_hmi.md)** — Brain–muscle coupling and assistive neurorehabilitation directions.
-
+- 🧠 **[Multichannel EEG–tES & Closed-Loop Neuromodulation](multichannel_eeg_tes_closed_loop.md)** — Impedance-gated multichannel neurotechnology benchmarks.
+- 🏥 **[Clinical Triage Workflow & Hospital Burden](clinical_triage_workflow_hospital_burden.md)** — Remote eHealth review and reducing unnecessary hospital referrals.
+- 🦿 **[Multi-Session Movement Variability & EMG/IMU Biomarkers](movement_variability_multisession_biomarkers.md)** — Longitudinal neurorehabilitation and movement variability modeling.
+- 🩹 **[Pressure-Sensing Smart Bandages & Offloading Adherence](pressure_sensor_smart_bandage_wound_care.md)** — Contact-quality gating and adherence-aware feedback in wound care.
 
 
 ### 📊 Business & Commercialization
