@@ -213,6 +213,10 @@
 - 🎛️ **[سنسینگ EMG با IMU + vAFE یکپارچه](integrated_imu_vafe_emg_sensing.md)** — ثبت EMG با الکترود خشک و زمینه حرکتی همراه با حذف تطبیقی نویز.
 - 🧠 **[نقشه راه شبکه عصبی و TinyML](neural_network_backprop_tinyml_roadmap.md)** — مبانی MLP/Backprop و مسیر حرکت از Random Forest به مدل‌های عصبی سبک ECG.
 - 🧘 **[تصور حرکتی و HMI توان‌بخشی](motor_imagery_neurorehab_hmi.md)** — کوپلینگ مغز-عضله و کاربردهای توان‌بخشی کمکی.
+- 🧠 **[EEG–tES چندکاناله و نورومدولاسیون حلقه‌بسته](multichannel_eeg_tes_closed_loop.md)** — بنچمارک‌های فناوری عصبی چندکاناله با گیتینگ امپدانس.
+- 🏥 **[گردش کار تریاژ بالینی و کاهش بار بیمارستان](clinical_triage_workflow_hospital_burden.md)** — بازبینی از راه دور eHealth و کاهش ارجاع‌های غیرضروری.
+- 🦿 **[تغییرپذیری حرکت چندسشن و بیومارکرهای EMG/IMU](movement_variability_multisession_biomarkers.md)** — مدل‌سازی تغییرپذیری حرکت و توان‌بخشی عصبی طولی.
+- 🩹 **[بندهای هوشمند فشارسنج و پایبندی تخلیه بار](pressure_sensor_smart_bandage_wound_care.md)** — گیتینگ کیفیت تماس و بازخورد آگاه به پایبندی در مراقبت زخم.
   
 
 ### 📊 کسب‌وکار و تجاری‌سازی (سطح بالا)
