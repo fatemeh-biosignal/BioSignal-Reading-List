@@ -217,6 +217,9 @@
 - 🏥 **[گردش کار تریاژ بالینی و کاهش بار بیمارستان](clinical_triage_workflow_hospital_burden.md)** — بازبینی از راه دور eHealth و کاهش ارجاع‌های غیرضروری.
 - 🦿 **[تغییرپذیری حرکت چندسشن و بیومارکرهای EMG/IMU](movement_variability_multisession_biomarkers.md)** — مدل‌سازی تغییرپذیری حرکت و توان‌بخشی عصبی طولی.
 - 🩹 **[بندهای هوشمند فشارسنج و پایبندی تخلیه بار](pressure_sensor_smart_bandage_wound_care.md)** — گیتینگ کیفیت تماس و بازخورد آگاه به پایبندی در مراقبت زخم.
+  - 🩸 **[فشار خون بدون کاف و همودینامیک پیوسته](cuffless_bp_continuous_hemodynamics.md)** — روندهای همودینامیک نوری PPG در کنار ECG.
+- 🦾 **[بازخورد حسی غیرمستقیم و HMI نوروپلاستیک](indirect_sensory_feedback_neuroplasticity_hmi.md)** — انگشتان رباتیک اضافه و رابط‌های کمکی انسان-ماشین.
+
   
 
 ### 📊 کسب‌وکار و تجاری‌سازی (سطح بالا)
