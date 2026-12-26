@@ -264,3 +264,7 @@ Short notes and observations from my daily reading on biomedical signal processi
 ### December 25, 2026
 - Explored multichannel EEG–tES platforms with impedance-gated stimulation/recording, clinical triage workflows to reduce hospital burden, multi-session EMG/IMU movement variability in neurorehabilitation, and pressure-sensing smart bandages for offloading adherence.
 - Added public high-level documentation on closed-loop neurotechnology, eHealth triage, longitudinal movement biomarkers, and contact-quality/adherence gating.
+
+### December 26, 2026
+- Explored cuffless blood pressure (PPG-based continuous hemodynamics) and indirect sensory feedback / supernumerary robotic digit neuroplasticity for future multimodal and assistive HMI directions.
+- Added public high-level documentation on continuous hemodynamics and assistive neuroplasticity HMI.
