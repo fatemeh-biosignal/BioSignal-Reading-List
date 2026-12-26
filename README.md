@@ -215,6 +215,8 @@ Here is a categorized guide to what you can find in this repository:
 - 🏥 **[Clinical Triage Workflow & Hospital Burden](clinical_triage_workflow_hospital_burden.md)** — Remote eHealth review and reducing unnecessary hospital referrals.
 - 🦿 **[Multi-Session Movement Variability & EMG/IMU Biomarkers](movement_variability_multisession_biomarkers.md)** — Longitudinal neurorehabilitation and movement variability modeling.
 - 🩹 **[Pressure-Sensing Smart Bandages & Offloading Adherence](pressure_sensor_smart_bandage_wound_care.md)** — Contact-quality gating and adherence-aware feedback in wound care.
+- 🩸 **[Cuffless BP & Continuous Hemodynamics](cuffless_bp_continuous_hemodynamics.md)** — Optical PPG hemodynamic trends alongside ECG.
+- 🦾 **[Indirect Sensory Feedback & Neuroplasticity HMI](indirect_sensory_feedback_neuroplasticity_hmi.md)** — Supernumerary robotic digits and assistive human–machine interfaces.
 
 
 ### 📊 Business & Commercialization
